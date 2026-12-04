@@ -1896,7 +1896,8 @@ p, li { font-size: var(--fs-body); line-height: var(--lh-body); color: var(--mut
 
 .gshot { border-bottom: 1px solid var(--tg-border); }
 .shot { border-radius: var(--radius-card); }
-.gshot img { border-radius: var(--radius-card); }
+/* gallery shots keep the card's own rounding; no inner radius */
+.gshot img { border-radius: 0; }
 
 /* 8 px mint strip above the footer */
 .footer {
