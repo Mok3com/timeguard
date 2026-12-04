@@ -1926,3 +1926,37 @@ html[lang="ar"] {
 
 /* hero calls to action sit on one row in both languages */
 .hero-btns .btn { padding-inline: 22px; }
+
+
+/* ---------- GitHub link: top bar + footer ---------- */
+.dlbar-gh {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: var(--r-pill);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  direction: ltr;
+  transition: background 0.2s ease, transform 0.24s var(--ease);
+}
+.dlbar-gh:hover { background: rgba(255, 255, 255, 0.24); transform: translateY(-1px); }
+.gh-ico { flex: 0 0 auto; display: block; }
+
+.foot-links a.foot-gh {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  direction: ltr;
+}
+
+@media (max-width: 520px) {
+  .dlbar-gh { padding: 6px 9px; font-size: 0.74rem; gap: 5px; }
+  .dlbar-gh .gh-ico { width: 15px; height: 15px; }
+  .dlbar-inner { gap: 6px; }
+}
