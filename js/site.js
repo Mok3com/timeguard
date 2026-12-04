@@ -65,16 +65,16 @@
       dlbNote: 'يفتح صفحة التحميل في نافذة جديدة.',
       contactTitle: 'للطلب والتفاصيل والتفعيل',
       contactSub: 'لو عندك سؤال عن مزايا البرنامج، أو محتاج تعرف طريقة الشراء أو تفعيل نسخة Pro، كلّمنا من القناة اللي تناسبك.',
-      contactC1T: 'سؤال عن المزايا أو طريقة الشراء',
-      contactC1D: 'اسأل عن أي أداة في البرنامج، أو اطلب تفاصيل النسخة الكاملة والتفعيل.',
-      contactCta: 'تواصل معنا',
-      contactC2T: 'نسخة ويندوز جاهزة للتجربة',
-      contactC2D: 'نزّل البرنامج وجرّب كل المزايا لمدة 30 يوم، وبعدها بتفضل أدوات الحماية المحلية شغّالة.',
-      contactDl: 'تحميل البرنامج',
-      contactC3T: 'صفحة البرنامج على فيسبوك',
-      contactC3D: 'تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.',
+      contactC1T: 'الشراء والتفعيل عبر البريد',
+      contactC1D: 'اكتب لنا عن النسخة الكاملة أو تفعيل Pro، ونرد عليك على نفس البريد.',
+      contactCta: 'راسلنا بالبريد',
+      contactEmailSub: 'Mok3com TimeGuard — استفسار عن الشراء والتفعيل',
+      contactC2T: 'صفحة البرنامج على فيسبوك',
+      contactC2D: 'تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.',
       contactFb: 'صفحة فيسبوك',
-      contactSoon: 'قريباً',
+      contactC3T: 'نسخة ويندوز جاهزة للتجربة',
+      contactC3D: 'نزّل البرنامج وجرّب كل المزايا لمدة 30 يوم، وبعدها بتفضل أدوات الحماية المحلية شغّالة.',
+      contactDl: 'تحميل البرنامج',
       footFb: 'فيسبوك',
       footContact: 'تواصل معنا', footLegal: 'إخلاء المسؤولية'
     },
@@ -116,16 +116,16 @@
       dlbNote: 'Opens the download page in a new tab.',
       contactTitle: 'Orders, details & activation',
       contactSub: 'Questions about what a feature does, how to buy, or how to activate a Pro copy? Reach us on whichever channel suits you.',
-      contactC1T: 'Ask about features or how to buy',
-      contactC1D: 'Ask about any tool in the program, or request details on the full version and activation.',
-      contactCta: 'Get in touch',
-      contactC2T: 'A Windows build ready to try',
-      contactC2D: 'Install it and use every feature for 30 days; the local protection tools keep working after that.',
-      contactDl: 'Download the program',
-      contactC3T: 'The program page on Facebook',
-      contactC3D: 'Follow the program’s official page for news and updates.',
+      contactC1T: 'Buying & activation by email',
+      contactC1D: 'Write to us about the full version or activating Pro, and we will reply to the same address.',
+      contactCta: 'Email us',
+      contactEmailSub: 'Mok3com TimeGuard — Buying & activation enquiry',
+      contactC2T: 'The program page on Facebook',
+      contactC2D: 'Follow the program’s official page for news and updates.',
       contactFb: 'Facebook page',
-      contactSoon: 'Soon',
+      contactC3T: 'A Windows build ready to try',
+      contactC3D: 'Install it and use every feature for 30 days; the local protection tools keep working after that.',
+      contactDl: 'Download the program',
       footFb: 'Facebook',
       footContact: 'Contact', footLegal: 'Legal notice'
     }
@@ -431,14 +431,16 @@
     el('contact-c1-t').textContent = u.contactC1T;
     el('contact-c1-d').textContent = u.contactC1D;
     el('contact-cta-t').textContent = u.contactCta;
+    if (el('contact-email')) {
+      el('contact-email').href = 'mailto:mok3com@mtguardpc.com?subject=' + encodeURIComponent(u.contactEmailSub);
+    }
     el('contact-c2-t').textContent = u.contactC2T;
     el('contact-c2-d').textContent = u.contactC2D;
-    el('contact-dl-t').textContent = u.contactDl;
+    el('contact-fb-t').textContent = u.contactFb;
     el('contact-c3-t').textContent = u.contactC3T;
     el('contact-c3-d').textContent = u.contactC3D;
-    el('contact-fb-t').textContent = u.contactFb;
+    el('contact-dl-t').textContent = u.contactDl;
     if (el('foot-fb')) el('foot-fb').textContent = u.footFb;
-    el('contact-cta-tag').textContent = u.contactSoon;
 
     document.title = u.metaTitle;
     setMeta('name', 'description', u.metaDesc);
