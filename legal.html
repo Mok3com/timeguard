@@ -86,6 +86,7 @@
 
           <h2>5. الترخيص والتحديثات</h2>
           <p>التثبيت والاستخدام يخضعان لشروط ترخيص البرنامج. وتجربة المزايا الكاملة متاحة 30 يوماً، وبعدها تظل أدوات الحماية المحلية وإضافة المتصفح واستراحات الصلاة تعمل. وقد نصدر تحديثات، ولا نضمن توافق كل إصدارات ويندوز أو الأجهزة المعدّلة مع كل تحديث.</p>
+          <p>النسخة الحالية 1.0.4 تعمل على ويندوز 11 وويندوز 10، وكذلك على ويندوز 8.1 وويندوز 7 (Service Pack 1) مع تثبيت .NET Framework 4، وأفضل تجربة على ويندوز 11 و10 بنسخة 64-بت. المتطلبات الكاملة وخطوات التثبيت في <a href="download.html">صفحة التحميل</a>.</p>
 
           <h2>6. حدود المسؤولية</h2>
           <p>إلى أقصى حد يسمح به القانون، لا نتحمل أي مسؤولية عن أضرار غير مباشرة أو تبعية أو عرضية، أو عن فقدان بيانات أو أرباح أو توقف عمل، ناتجة عن استخدام البرنامج أو عن عدم القدرة على استخدامه. ولا شيء في هذه الصفحة يحدّ من أي حق لا يجوز الحدّ منه قانوناً.</p>
@@ -118,6 +119,7 @@
 
           <h2>5. Licence and updates</h2>
           <p>Installing and using the Program is subject to its licence terms. The full feature set is available to try for 30 days, and after that the local protection tools, the browser extension and the prayer and health breaks keep working. We may release updates, and we cannot promise that every Windows version or modified device will work with every update.</p>
+          <p>Version 1.0.4 runs on Windows 11 and Windows 10, and also on Windows 8.1 and Windows 7 (Service Pack 1) with .NET Framework 4 installed; Windows 11 and 10 64-bit give the best experience. The full requirements and install steps are on the <a href="download.html">download page</a>.</p>
 
           <h2>6. Limitation of liability</h2>
           <p>To the fullest extent the law allows, we are not liable for indirect, consequential or incidental damage, or for lost data, lost profit or business interruption, arising from the use of the Program or from being unable to use it. Nothing on this page limits any right that cannot be limited by law.</p>
@@ -145,6 +147,7 @@
       <div class="foot-links">
         <a class="foot-gh" href="https://github.com/mok3com/timeguard" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="gh-ico" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
         <a href="index.html" id="foot-home">الموقع</a>
+        <a href="download.html" id="foot-download">التحميل</a>
         <a href="index.html#contact" id="foot-contact">تواصل معنا</a>
         <a href="https://www.facebook.com/mtguard/" id="foot-fb" target="_blank" rel="noopener noreferrer">فيسبوك</a>
       </div>
@@ -166,7 +169,7 @@
         back: 'العودة للموقع',
         backBtn: 'العودة إلى الموقع',
         footDesc: 'رعاية أسرية ذكية وتنظيم وقت العائلة',
-        home: 'الموقع', contact: 'تواصل معنا', fb: 'فيسبوك',
+        home: 'الموقع', download: 'التحميل', contact: 'تواصل معنا', fb: 'فيسبوك',
         dlTag: '🪟 نسخة ويندوز', dlText: 'جرّب Mok3com TimeGuard كامل المزايا 30 يوماً',
         dlBtn: 'تحميل البرنامج', dlClose: 'إغلاق شريط التحميل', langBtn: 'English'
       },
@@ -180,7 +183,7 @@
         back: 'Back to site',
         backBtn: 'Back to the site',
         footDesc: 'Smart Family Care & Balanced Screen Time',
-        home: 'Site', contact: 'Contact', fb: 'Facebook',
+        home: 'Site', download: 'Download', contact: 'Contact', fb: 'Facebook',
         dlTag: '🪟 Windows build', dlText: 'Try every Mok3com TimeGuard feature for 30 days',
         dlBtn: 'Download', dlClose: 'Dismiss download bar', langBtn: 'العربية'
       }
@@ -220,6 +223,7 @@
       set('lg-back', t.backBtn);
       set('foot-desc', t.footDesc);
       set('foot-home', t.home);
+      set('foot-download', t.download);
       set('foot-contact', t.contact);
       set('foot-fb', t.fb);
       set('dlbar-tag', t.dlTag);

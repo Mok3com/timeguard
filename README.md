@@ -33,13 +33,13 @@
 - **تحكم عن بُعد:** عبر بوت تيليجرام أو لوحة ويب، من أي مكان.
 
 ### المتطلبات
-- كمبيوتر بنظام **Windows**. البرنامج بيحمي أجهزة الكمبيوتر بس، ومش بيحمي الموبايلات.
+- كمبيوتر بنظام **Windows**: يعمل على ويندوز 11 وويندوز 10 (أفضل تجربة)، وكذلك على ويندوز 8.1 وويندوز 7 (Service Pack 1) مع تثبيت .NET Framework 4. البرنامج بيحمي أجهزة الكمبيوتر بس، ومش بيحمي الموبايلات.
 - تجربة كاملة لكل المزايا لمدة **30 يوماً**، وبعدها البرنامج بيفضل شغّال بدون إنترنت.
 
 ### التحميل
 **[⬇ حمّل Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
-لو ظهرت لك رسالة **Windows protected your PC**: اضغط **More info** ثم **Run anyway**.
+لو ظهرت لك رسالة **Windows protected your PC**: اضغط **More info** ثم **Run anyway**. الشرح خطوة بخطوة والمتطلبات الكاملة في [صفحة التحميل](https://mtguardpc.com/download.html).
 
 ### تواصل معنا
 الموقع: [mtguardpc.com](https://mtguardpc.com) · [تيليجرام](https://t.me/Mok3comTimeGuardNews) · [واتساب](https://wa.me/mok3com) · [فيسبوك](https://www.facebook.com/mtguard/) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
@@ -80,13 +80,13 @@ A family care program for **Windows** PCs. It helps you manage your children's c
 - **Remote control:** through a Telegram bot or a web panel, from anywhere.
 
 ### Requirements
-- A **Windows** PC. The program protects Windows computers only, not phones.
+- A **Windows** PC: runs on Windows 11 and Windows 10 (best experience), and also on Windows 8.1 and Windows 7 (Service Pack 1) with .NET Framework 4 installed. The program protects Windows computers only, not phones.
 - A full 30-day trial of every feature, then it keeps working offline.
 
 ### Download
 **[⬇ Download Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
-If Windows shows **Windows protected your PC**, click **More info**, then **Run anyway**.
+If Windows shows **Windows protected your PC**, click **More info**, then **Run anyway**. Step-by-step help and the full requirements are on the [download page](https://mtguardpc.com/download.html).
 
 ### Contact
 Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/mtguard/) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
@@ -126,14 +126,14 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 - **远程控制：** 通过 Telegram 机器人或网页面板，随时随地使用。
 
 ### 系统要求与语言
-- 需要 **Windows** 电脑。本程序仅保护 Windows 电脑，不保护手机。
+- 需要 **Windows** 电脑：支持 Windows 11、Windows 10（体验最佳），也支持 Windows 8.1 和 Windows 7（Service Pack 1，需安装 .NET Framework 4）。本程序仅保护 Windows 电脑，不保护手机。
 - 可完整试用全部功能 **30 天**，之后程序仍可离线继续使用。
 - **程序界面语言为阿拉伯语和英语。** 本页提供多种语言仅为方便介绍。
 
 ### 下载
 **[⬇ 下载 Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
-如果 Windows 显示 **Windows protected your PC**，请点击 **More info**，然后点击 **Run anyway**。
+如果 Windows 显示 **Windows protected your PC**，请点击 **More info**，然后点击 **Run anyway**。详细步骤与完整系统要求见[下载页面](https://mtguardpc.com/download.html)。
 
 ### 联系我们
 网站: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/mtguard/) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
@@ -173,14 +173,14 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 - **रिमोट कंट्रोल:** Telegram बॉट या वेब पैनल से, कहीं से भी।
 
 ### ज़रूरतें और भाषा
-- एक **Windows** पीसी। यह प्रोग्राम केवल Windows कंप्यूटरों की सुरक्षा करता है, फ़ोन की नहीं।
+- एक **Windows** पीसी: Windows 11 और Windows 10 (सबसे अच्छा अनुभव) पर चलता है, और Windows 8.1 तथा Windows 7 (Service Pack 1, .NET Framework 4 के साथ) पर भी। यह प्रोग्राम केवल Windows कंप्यूटरों की सुरक्षा करता है, फ़ोन की नहीं।
 - सभी सुविधाओं का पूरा **30 दिन** का ट्रायल, उसके बाद भी यह ऑफ़लाइन काम करता रहता है।
 - **प्रोग्राम का इंटरफ़ेस अरबी और अंग्रेज़ी में है।** यह पेज अलग-अलग भाषाओं में केवल परिचय के लिए है।
 
 ### डाउनलोड
 **[⬇ Mok3com.TimeGuard.Setup.exe डाउनलोड करें](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
-अगर Windows में **Windows protected your PC** दिखे, तो **More info** पर क्लिक करें, फिर **Run anyway** पर।
+अगर Windows में **Windows protected your PC** दिखे, तो **More info** पर क्लिक करें, फिर **Run anyway** पर। पूरे चरण और सिस्टम आवश्यकताएँ [डाउनलोड पेज](https://mtguardpc.com/download.html) पर हैं।
 
 ### संपर्क
 वेबसाइट: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/mtguard/) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
@@ -220,14 +220,14 @@ Un programa de cuidado familiar para PC con **Windows**. Te ayuda a organizar el
 - **Control remoto:** con un bot de Telegram o un panel web, desde cualquier lugar.
 
 ### Requisitos e idioma
-- Un PC con **Windows**. El programa protege solo ordenadores con Windows, no teléfonos.
+- Un PC con **Windows**: funciona en Windows 11 y Windows 10 (la mejor experiencia), y también en Windows 8.1 y Windows 7 (Service Pack 1) con .NET Framework 4 instalado. El programa protege solo ordenadores con Windows, no teléfonos.
 - Prueba completa de 30 días con todas las funciones y, después, sigue funcionando sin conexión.
 - **La interfaz del programa está en árabe e inglés.** Esta página está en varios idiomas solo para presentarlo.
 
 ### Descarga
 **[⬇ Descargar Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
-Si Windows muestra **Windows protected your PC**, haz clic en **More info** y luego en **Run anyway**.
+Si Windows muestra **Windows protected your PC**, haz clic en **More info** y luego en **Run anyway**. Los pasos detallados y los requisitos completos están en la [página de descarga](https://mtguardpc.com/download.html).
 
 ### Contacto
 Sitio web: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/mtguard/) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)

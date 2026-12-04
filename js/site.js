@@ -30,10 +30,12 @@
     ar: {
       navTag: 'رعاية أسرية ذكية',
       navFeat: 'المميزات', navTour: 'جولة بالصور', navHow: 'طريقة العمل',
-      navPlans: 'المحلي و Pro', navGuides: 'أدلة الاستخدام', navFaq: 'الأسئلة الشائعة',
+      navPlans: 'المحلي و Pro', navGuides: 'أدلة الاستخدام', navFaq: 'الأسئلة الشائعة', navDl: 'التحميل',
       heroBadge: '🛡️ رعاية أسرية ذكية لأجهزة ويندوز',
       heroTitle: 'نظّم وقت أطفالك على الكمبيوتر واطمن عليهم بأمان وهدوء، من البيت أو من أي مكان',
       heroSub: 'برنامج متكامل يجمع بين تنظيم ساعات اللعب والدراسة، حظر البرامج والمواقع الضارة، استراحات الصلاة والعين مع الأذان، البث الحي والتحكم عن بُعد، وإدارة البرامج العاملة لحظياً بدون أي تعقيد.',
+      heroOs: 'يعمل على ويندوز 11 و10 (أفضل تجربة) وويندوز 8.1 وويندوز 7 SP1',
+      heroOsLink: 'متطلبات النظام والتحميل',
       heroCtaTour: '🖼️ استكشف كل الأدوات بالصور',
       heroCtaPdf: '📥 تحميل دليل الاستخدام PDF',
       stats: [['12', 'شاشة وأداة متكاملة'], ['30', 'يوم تجربة كاملة'], ['2', 'لغة عربية وإنجليزية فورية']],
@@ -63,6 +65,7 @@
       dlbSub: 'نسخة ويندوز بتثبيت خطوة واحدة، وتجربة كاملة لكل المزايا لمدة 30 يوم.',
       dlbCta: 'تحميل البرنامج الآن',
       dlbNote: 'لو ظهرت رسالة «Windows protected your PC»: اضغط «More info» ثم «Run anyway».',
+      dlbMore: 'متطلبات النظام وشرح التثبيت خطوة بخطوة',
       contactTitle: 'للطلب والتفاصيل والتفعيل',
       contactSub: 'لو عندك سؤال عن مزايا البرنامج، أو محتاج تعرف طريقة الشراء أو تفعيل نسخة Pro، كلّمنا من القناة اللي تناسبك.',
       contactC1T: 'الشراء والتفعيل عبر البريد',
@@ -84,10 +87,12 @@
     en: {
       navTag: 'Smart Parental Care',
       navFeat: 'Features', navTour: 'Visual Tour', navHow: 'How It Works',
-      navPlans: 'Local vs Pro', navGuides: 'User Guides', navFaq: 'FAQ',
+      navPlans: 'Local vs Pro', navGuides: 'User Guides', navFaq: 'FAQ', navDl: 'Download',
       heroBadge: '🛡️ Smart Family Care for Windows PCs',
       heroTitle: 'Guide Your Children’s Screen Time Safely, At Home or Anywhere',
       heroSub: 'An all-in-one family suite with daily time limits, app & website blocking, prayer & eye-rest breaks with Adhan, smooth live screen viewing, and instant running-app controls.',
+      heroOs: 'Runs on Windows 11 and 10 (best experience), Windows 8.1 and Windows 7 SP1',
+      heroOsLink: 'System requirements & download',
       heroCtaTour: '🖼️ Explore All Tools Visually',
       heroCtaPdf: '📥 Download PDF User Guide',
       stats: [['12', 'Complete Visual Guides'], ['30', 'Day Full Trial'], ['2', 'Arabic & English Ready']],
@@ -117,6 +122,7 @@
       dlbSub: 'Windows build — a one-step install, and a full 30-day trial of every feature.',
       dlbCta: 'Download the program',
       dlbNote: 'If Windows shows "Windows protected your PC": click "More info", then "Run anyway".',
+      dlbMore: 'System requirements and step-by-step install',
       contactTitle: 'Orders, details & activation',
       contactSub: 'Questions about what a feature does, how to buy, or how to activate a Pro copy? Reach us on whichever channel suits you.',
       contactC1T: 'Buying & activation by email',
@@ -171,6 +177,7 @@
     { arQ: 'هل يقيّد البرنامج حسابي الشخصي كأب أو أم؟', arA: 'لا أبداً. بمجرد ضبط حسابك في ويندوز على وضع «مدير النظام / الأب» يظل حراً بالكامل بينما تطبق الحدود على حسابات الأطفال فقط.', enQ: 'Will it restrict my own parent account?', enA: 'Never. Once your account is marked as System Admin / Parent, it remains 100% unrestricted.' },
     { arQ: 'هل أحتاج إلى حساب سحابي للتحكم في جهاز طفلي في المنزل؟', arA: 'يمكنك استخدام حساب العائلة الموحّد (مع تحديث تلقائي كل 5 دقائق)، أو استخدام «الاتصال السريع» مباشرة برقم الجهاز المكوّن من 9 أرقام بدون أي حساب.', enQ: 'Do I have to create a cloud account to connect to another PC?', enA: 'No! Use your Family Account for automatic 5-minute sync, OR use 9-digit Quick Connect without an account.' },
     { arQ: 'هل إضافة المتصفح تسجّل المواقع والمدة على حسابات الأطفال؟', arA: 'نعم، تحسب كل موقع يزوره الطفل والوقت الفعلي الذي قضاه فيه مع حفظ الزيارات تلقائياً وتنبيهك فوراً عند حظر أي موقع.', enQ: 'Does the browser extension record visited websites and time spent?', enA: 'Yes! It records each visited site and real active duration automatically for child accounts (and optionally for diagnostics on admin).' },
+    { arQ: 'هل البرنامج يعمل على ويندوز 7 و10 و11؟', arA: 'نعم. النسخة الحالية 1.0.4 تعمل على ويندوز 11 وويندوز 10، وكذلك على ويندوز 8.1 وويندوز 7 (Service Pack 1) مع تثبيت .NET Framework 4. أفضل تجربة على ويندوز 11 و10 بنسخة 64-بت، والتحكم عن بُعد يحتاج ويندوز 10 أو 11 64-بت. كل التفاصيل في صفحة التحميل.', enQ: 'Does it run on Windows 7, 10 and 11?', enA: 'Yes. Version 1.0.4 runs on Windows 11 and Windows 10, and also on Windows 8.1 and Windows 7 (Service Pack 1) with .NET Framework 4 installed. Windows 11 and 10 64-bit give the best experience, and remote control needs 64-bit Windows 10 or 11. Full details are on the download page.' },
     { arQ: 'ماذا يحدث بعد انتهاء فترة الـ 30 يوماً التجريبية إذا لم أشترك في Pro؟', arA: 'تستمر جميع أدوات الحماية المحلية على الكمبيوتر وإضافة المتصفح والأذان ومدير المهام المحلي في العمل دون توقف بعد انتهاء التجربة، دون اتصال بالإنترنت وبدون الخدمات السحابية والذكاء الاصطناعي.', enQ: 'What keeps working if I don’t upgrade after the 30-day Pro trial?', enA: 'All local protections, browser extension filtering, health & prayer breaks, Adhan audio, and local task management keep working after the trial, offline, without the internet services and AI.' }
   ];
 
@@ -383,10 +390,13 @@
     el('nav-plans').textContent = u.navPlans;
     el('nav-guides').textContent = u.navGuides;
     el('nav-faq').textContent = u.navFaq;
+    if (el('nav-dl')) el('nav-dl').textContent = u.navDl;
 
     el('hero-badge').textContent = u.heroBadge;
     el('hero-title').textContent = u.heroTitle;
     el('hero-sub').textContent = u.heroSub;
+    if (el('hero-os')) el('hero-os').textContent = u.heroOs;
+    if (el('hero-os-link')) el('hero-os-link').textContent = u.heroOsLink;
     el('hero-cta-tour').textContent = u.heroCtaTour;
     el('hero-cta-pdf').textContent = u.heroCtaPdf;
     el('hero-cta-pdf').setAttribute('href', ar ? 'downloads/Mok3com_TimeGuard_User_Guide_AR.pdf' : 'downloads/Mok3com_TimeGuard_User_Guide_EN.pdf');
@@ -431,6 +441,7 @@
     el('dlb-sub').textContent = u.dlbSub;
     el('dlb-cta-t').textContent = u.dlbCta;
     el('dlb-note').textContent = u.dlbNote;
+    if (el('dlb-more')) el('dlb-more').textContent = u.dlbMore;
 
     el('contact-title').textContent = u.contactTitle;
     el('contact-sub').textContent = u.contactSub;

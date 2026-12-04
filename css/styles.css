@@ -1293,6 +1293,13 @@ html.aos-on [data-aos].aos-animate {
 }
 
 /* ---------- 16. Responsive ---------- */
+/* keep the eight nav links + language switch on one row on laptop widths */
+@media (max-width: 1500px) {
+  .nav-inner { gap: 14px; }
+  .nav-links { gap: 4px; }
+  .nav-links a { padding: 8px 7px; font-size: 0.85rem; }
+}
+
 @media (max-width: 1080px) {
   .nav-links { gap: 2px; }
   .nav-links a { padding: 8px 7px; font-size: 0.87rem; }
@@ -1959,4 +1966,85 @@ html[lang="ar"] {
   .dlbar-gh { padding: 6px 9px; font-size: 0.74rem; gap: 5px; }
   .dlbar-gh .gh-ico { width: 15px; height: 15px; }
   .dlbar-inner { gap: 6px; }
+}
+
+/* ---------- download page ---------- */
+.hero-os {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.8;
+}
+.hero-os a { color: var(--brand); font-weight: 700; text-decoration: none; }
+.hero-os a:hover { text-decoration: underline; }
+
+.dlband-more { margin: 10px 0 0; text-align: center; font-size: 0.92rem; }
+.dlband-more a { color: var(--brand); font-weight: 700; text-decoration: none; }
+.dlband-more a:hover { text-decoration: underline; }
+
+.dlp-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: clamp(18px, 3vw, 28px);
+  margin: 0 0 28px;
+  box-shadow: 0 22px 46px -34px rgba(12, 27, 51, 0.5);
+}
+.dlp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.02rem;
+  padding-block: 14px;
+}
+.dlp-facts { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 8px; }
+.dlp-facts li { color: var(--body); font-size: 0.95rem; }
+.dlp-facts strong { color: var(--ink); }
+.dlp-hash { margin: 16px 0 0; font-size: 0.9rem; color: var(--body); }
+.dlp-hash code {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 8px 10px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  font-size: 0.76rem;
+  word-break: break-all;
+}
+.dlp-alt { margin: 12px 0 0; font-size: 0.9rem; color: var(--muted); }
+.dlp-table-wrap {
+  overflow-x: auto;
+  margin: 0 0 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+}
+.dlp-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.dlp-table th,
+.dlp-table td {
+  text-align: start;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line-2);
+  vertical-align: top;
+}
+.dlp-table tr:last-child th,
+.dlp-table tr:last-child td { border-bottom: 0; }
+.dlp-table th {
+  width: 30%;
+  color: var(--ink);
+  font-weight: 700;
+  background: var(--surface-soft);
+  white-space: nowrap;
+}
+.dlp-table td { color: var(--body); line-height: 1.8; }
+.dlp-steps { margin: 0 0 16px; padding-inline-start: 22px; color: var(--body); }
+.dlp-steps li { margin-bottom: 10px; line-height: 1.9; }
+.dlp-steps strong { color: var(--ink); }
+.dlp-guides { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 16px; }
+.legal-doc h3 {
+  margin: 22px 0 8px;
+  font-size: var(--fs-h3);
+  color: var(--ink);
+}
+@media (max-width: 600px) {
+  .dlp-table th { white-space: normal; width: 42%; }
 }
