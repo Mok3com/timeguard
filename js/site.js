@@ -75,6 +75,7 @@
       contactC3D: 'تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.',
       contactFb: 'صفحة فيسبوك',
       contactSoon: 'قريباً',
+      footFb: 'فيسبوك',
       footContact: 'تواصل معنا', footLegal: 'الإخلاء القانوني'
     },
     en: {
@@ -125,6 +126,7 @@
       contactC3D: 'Follow the program’s official page for news and updates.',
       contactFb: 'Facebook page',
       contactSoon: 'Soon',
+      footFb: 'Facebook',
       footContact: 'Contact', footLegal: 'Legal notice'
     }
   };
@@ -437,8 +439,8 @@
     el('contact-c3-t').textContent = u.contactC3T;
     el('contact-c3-d').textContent = u.contactC3D;
     el('contact-fb-t').textContent = u.contactFb;
+    if (el('foot-fb')) el('foot-fb').textContent = u.footFb;
     el('contact-cta-tag').textContent = u.contactSoon;
-    el('contact-fb-tag').textContent = u.contactSoon;
 
     document.title = u.metaTitle;
     setMeta('name', 'description', u.metaDesc);
