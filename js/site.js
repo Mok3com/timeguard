@@ -72,6 +72,9 @@
       contactC2T: 'الشراء والتفعيل على واتساب',
       contactC2D: 'كلّمنا على واتساب لتفاصيل النسخة الكاملة والتفعيل.',
       contactWa: 'واتساب',
+      contactC4T: 'قناة تليجرام للأخبار والتحديثات',
+      contactC4D: 'اشترك في القناة لتصلك آخر الأخبار والتحديثات أولاً بأول.',
+      contactTg: 'قناة تليجرام',
       contactC3T: 'صفحة البرنامج على فيسبوك',
       contactC3D: 'تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.',
       contactFb: 'صفحة فيسبوك',
@@ -123,6 +126,9 @@
       contactC2T: 'Buying & activation on WhatsApp',
       contactC2D: 'Message us on WhatsApp for the full version or activating Pro.',
       contactWa: 'WhatsApp',
+      contactC4T: 'Telegram channel for news & updates',
+      contactC4D: 'Join the channel to get news and updates as they happen.',
+      contactTg: 'Telegram channel',
       contactC3T: 'The program page on Facebook',
       contactC3D: 'Follow the program’s official page for news and updates.',
       contactFb: 'Facebook page',
@@ -437,6 +443,9 @@
     el('contact-c2-t').textContent = u.contactC2T;
     el('contact-c2-d').textContent = u.contactC2D;
     el('contact-wa-t').textContent = u.contactWa;
+    el('contact-c4-t').textContent = u.contactC4T;
+    el('contact-c4-d').textContent = u.contactC4D;
+    el('contact-tg-t').textContent = u.contactTg;
     el('contact-c3-t').textContent = u.contactC3T;
     el('contact-c3-d').textContent = u.contactC3D;
     el('contact-fb-t').textContent = u.contactFb;
