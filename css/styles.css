@@ -1807,3 +1807,119 @@ a[data-placeholder] { cursor: default; }
 
 /* anchor offset so a #dlband jump clears the fixed bar + navbar */
 #dlband { scroll-margin-top: calc(var(--dlbar-h) + 96px); }
+
+/* ============================================================
+   17. Shared visual identity — site and program page
+   One palette, type scale, radius and shadow set for both.
+   ============================================================ */
+:root {
+  --tg-blue: #1D5AE0;
+  --tg-ink: #12306B;
+  --tg-mint: #0B9E77;
+  --tg-bg: #F4F8FF;
+  --tg-bg-2: #DEECFF;
+  --tg-card: #FFFFFF;
+  --tg-border: #D6E2F7;
+  --tg-muted: #54688C;
+  --radius-card: 24px;
+  --radius-pill: 999px;
+  --shadow-card: 0 18px 40px rgba(18, 48, 107, 0.12);
+
+  /* remap the working tokens onto the identity */
+  --ink: var(--tg-ink);
+  --ink-2: #1B3F80;
+  --body: var(--tg-muted);
+  --muted: var(--tg-muted);
+  --line: var(--tg-border);
+  --line-2: #E6EFFB;
+  --bg: var(--tg-bg);
+  --bg-alt: #EAF2FF;
+  --brand: var(--tg-blue);
+  --mint: var(--tg-mint);
+
+  --font-ar: "Noto Sans Arabic", "Tajawal", sans-serif;
+  --font-en: "Inter", "Noto Sans", sans-serif;
+
+  --fs-h1: clamp(2rem, 1.12rem + 2.6vw, 3.5rem);
+  --fs-h2: clamp(1.5rem, 1.16rem + 1.3vw, 2.25rem);
+  --fs-h3: clamp(1.06rem, 0.96rem + 0.45vw, 1.5rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
+  --lh-h1: 1.16;
+  --lh-h2: 1.24;
+  --lh-body: 1.7;
+}
+
+html { background: var(--tg-bg); }
+
+body {
+  background: linear-gradient(90deg, var(--tg-bg), var(--tg-bg-2));
+  color: var(--body);
+}
+
+h1 { font-size: var(--fs-h1); line-height: var(--lh-h1); }
+h2 { font-size: var(--fs-h2); line-height: var(--lh-h2); }
+h3 { font-size: var(--fs-h3); line-height: 1.34; }
+
+p, li { font-size: var(--fs-body); line-height: var(--lh-body); color: var(--muted); }
+
+.section.alt {
+  background: rgba(255, 255, 255, 0.55);
+  border-block: 1px solid rgba(214, 226, 247, 0.75);
+}
+
+.btn {
+  min-height: 48px;
+  padding: 0 28px;
+  border-radius: var(--radius-pill);
+}
+
+.btn-primary {
+  background: var(--tg-blue);
+  box-shadow: 0 14px 26px -16px rgba(29, 90, 224, 0.62);
+}
+
+.btn-outline {
+  background: #fff;
+  color: var(--tg-blue);
+  border: 1.5px solid var(--tg-blue);
+  box-shadow: none;
+}
+
+.fcard,
+.contact-card,
+.pcard,
+.gcard {
+  border-radius: var(--radius-card);
+  border-color: var(--tg-border);
+  box-shadow: var(--shadow-card);
+}
+
+.gshot { border-bottom: 1px solid var(--tg-border); }
+.shot { border-radius: var(--radius-card); }
+.gshot img { border-radius: var(--radius-card); }
+
+/* 8 px mint strip above the footer */
+.footer {
+  position: relative;
+  border-top: 0;
+  background: rgba(255, 255, 255, 0.6);
+}
+.footer::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 8px;
+  background: var(--tg-mint);
+}
+
+/* Arabic keeps a little more air than the Latin scale (it always has here) */
+html[lang="ar"] {
+  --fs-h1: clamp(1.95rem, 1.08rem + 2.45vw, 3.5rem);
+  --lh-h1: 1.3;
+  --lh-h2: 1.34;
+  --lh-body: 1.8;
+}
+
+/* hero calls to action sit on one row in both languages */
+.hero-btns .btn { padding-inline: 22px; }
