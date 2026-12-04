@@ -1293,35 +1293,18 @@ html.aos-on [data-aos].aos-animate {
 }
 
 /* ---------- 16. Responsive ---------- */
-/* keep the eight nav links + language switch on one row on laptop widths */
-@media (max-width: 1500px) {
-  .nav-inner { gap: 14px; }
-  .nav-links { gap: 4px; }
-  .nav-links a { padding: 8px 7px; font-size: 0.85rem; }
+/* nav density: the eight links + two buttons stay on one row from 1151px up */
+.nav-inner { gap: clamp(8px, 1.2vw, 18px); }
+.nav-links { gap: clamp(2px, 0.5vw, 10px); }
+.nav-links a { padding: 8px 6px; font-size: 0.85rem; }
+
+/* laptops: keep the links visible and drop the wordmark instead of the menu */
+@media (max-width: 1400px) {
+  .brand-text { display: none; }
 }
 
-@media (max-width: 1080px) {
-  .nav-links { gap: 2px; }
-  .nav-links a { padding: 8px 7px; font-size: 0.87rem; }
-  .brand-text span { display: none; }
-}
-
-@media (max-width: 980px) {
-  :root {
-    --logo-max: 74px;
-    --logo-min: 42px;
-    --hdr-max: 88px;
-    --hdr-min: 66px;
-  }
-
-  .hero-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: clamp(26px, 5vw, 40px);
-  }
-
-  .hero-sub { max-width: none; }
-  .hero-stats { max-width: none; }
-
+/* menu button takes over before the links could overflow */
+@media (max-width: 1150px) {
   .nav-toggle { display: grid; }
 
   .nav-links {
@@ -1357,7 +1340,26 @@ html.aos-on [data-aos].aos-animate {
   .nav-links a::after { display: none; }
   .nav-links a:hover { background: var(--surface-soft); }
 
+  .brand-text { display: inline-flex; }
   .brand-text span { display: block; }
+}
+
+@media (max-width: 980px) {
+  :root {
+    --logo-max: 74px;
+    --logo-min: 42px;
+    --hdr-max: 88px;
+    --hdr-min: 66px;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(26px, 5vw, 40px);
+  }
+
+  .hero-sub { max-width: none; }
+  .hero-stats { max-width: none; }
+
 }
 
 @media (max-width: 760px) {
@@ -1394,6 +1396,31 @@ html.aos-on [data-aos].aos-animate {
   .hero-stats b { font-size: 1.4rem; }
   .gallery-grid { grid-template-columns: minmax(0, 1fr); }
   .lb-nav { width: 38px; height: 38px; font-size: 22px; }
+}
+
+/* ---------- 16b. Small phones ---------- */
+@media (max-width: 640px) {
+  .dlbar-tag,
+  .dlbar-gh { display: none; }
+  .dlbar-inner { gap: 8px; }
+  .dlbar-text { font-size: 0.8rem; }
+  .dlbar-btn { padding: 6px 12px; font-size: 0.78rem; }
+}
+
+@media (max-width: 430px) {
+  .brand-text { display: none; }
+  .btn-lang { padding: 7px 10px; font-size: 0.76rem; }
+  .dlp-btn {
+    white-space: normal;
+    text-align: center;
+    font-size: 0.92rem;
+    padding-inline: 16px;
+  }
+  .dlp-card { padding: 16px; }
+  .dlp-table th,
+  .dlp-table td { padding: 9px 10px; font-size: 0.88rem; }
+  .dlp-hash code { font-size: 0.7rem; }
+  .dlp-guides .btn { width: 100%; justify-content: center; }
 }
 
 /* ---------- 17. Motion preferences ---------- */
@@ -2047,4 +2074,39 @@ html[lang="ar"] {
 }
 @media (max-width: 600px) {
   .dlp-table th { white-space: normal; width: 42%; }
+}
+
+/* ---------- 17. Responsive hardening (all pages) ---------- */
+/* Wide desktop: keep the navbar inside its container */
+@media (min-width: 1151px) {
+  .nav-inner { gap: clamp(6px, 0.9vw, 12px); }
+  .nav-links { gap: clamp(3px, 0.6vw, 6px); }
+  .nav-links a { padding-inline: 4px; }
+}
+/* Plans grid never wider than the viewport */
+.split-plans { grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); }
+.pcard { min-width: 0; }
+
+/* Small phones and narrow windows */
+@media (max-width: 640px) {
+  .dlbar-gh { display: none; }
+  .dlbar-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .dlbar-inner { gap: 8px; }
+}
+@media (max-width: 560px) {
+  .dlbar-text { display: none; }
+  .dlbar-inner { justify-content: space-between; }
+  #back-top { display: none; }
+}
+@media (max-width: 430px) {
+  .brand-text { display: none; }
+  .nav-inner { gap: 8px; }
+  .nav-cta { gap: 6px; }
+  .btn-lang { padding-inline: 10px; font-size: 0.78rem; }
+  .dlp-btn { width: 100%; justify-content: center; text-align: center; font-size: 0.9rem; padding-inline: 14px; max-width: 100%; }
+  .dlp-btn > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .dlp-card { padding: 16px; }
+  .dlp-table th, .dlp-table td { padding: 10px; font-size: 0.9rem; }
+  .dlp-hash code { font-size: 0.68rem; }
+  .dlp-guides .btn { width: 100%; justify-content: center; }
 }
