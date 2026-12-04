@@ -69,12 +69,12 @@
       contactC1D: 'اكتب لنا عن النسخة الكاملة أو تفعيل Pro، ونرد عليك على نفس البريد.',
       contactCta: 'راسلنا بالبريد',
       contactEmailSub: 'Mok3com TimeGuard — استفسار عن الشراء والتفعيل',
-      contactC2T: 'صفحة البرنامج على فيسبوك',
-      contactC2D: 'تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.',
+      contactC2T: 'الشراء والتفعيل على واتساب',
+      contactC2D: 'كلّمنا على واتساب لتفاصيل النسخة الكاملة والتفعيل.',
+      contactWa: 'واتساب',
+      contactC3T: 'صفحة البرنامج على فيسبوك',
+      contactC3D: 'تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.',
       contactFb: 'صفحة فيسبوك',
-      contactC3T: 'نسخة ويندوز جاهزة للتجربة',
-      contactC3D: 'نزّل البرنامج وجرّب كل المزايا لمدة 30 يوم، وبعدها بتفضل أدوات الحماية المحلية شغّالة.',
-      contactDl: 'تحميل البرنامج',
       footFb: 'فيسبوك',
       footContact: 'تواصل معنا', footLegal: 'إخلاء المسؤولية'
     },
@@ -120,12 +120,12 @@
       contactC1D: 'Write to us about the full version or activating Pro, and we will reply to the same address.',
       contactCta: 'Email us',
       contactEmailSub: 'Mok3com TimeGuard — Buying & activation enquiry',
-      contactC2T: 'The program page on Facebook',
-      contactC2D: 'Follow the program’s official page for news and updates.',
+      contactC2T: 'Buying & activation on WhatsApp',
+      contactC2D: 'Message us on WhatsApp for the full version or activating Pro.',
+      contactWa: 'WhatsApp',
+      contactC3T: 'The program page on Facebook',
+      contactC3D: 'Follow the program’s official page for news and updates.',
       contactFb: 'Facebook page',
-      contactC3T: 'A Windows build ready to try',
-      contactC3D: 'Install it and use every feature for 30 days; the local protection tools keep working after that.',
-      contactDl: 'Download the program',
       footFb: 'Facebook',
       footContact: 'Contact', footLegal: 'Legal notice'
     }
@@ -436,10 +436,10 @@
     }
     el('contact-c2-t').textContent = u.contactC2T;
     el('contact-c2-d').textContent = u.contactC2D;
-    el('contact-fb-t').textContent = u.contactFb;
+    el('contact-wa-t').textContent = u.contactWa;
     el('contact-c3-t').textContent = u.contactC3T;
     el('contact-c3-d').textContent = u.contactC3D;
-    el('contact-dl-t').textContent = u.contactDl;
+    el('contact-fb-t').textContent = u.contactFb;
     if (el('foot-fb')) el('foot-fb').textContent = u.footFb;
 
     document.title = u.metaTitle;
