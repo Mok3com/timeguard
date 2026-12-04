@@ -7,7 +7,7 @@
 
 [**⬇ تحميل البرنامج لويندوز &nbsp;|&nbsp; Download for Windows**](https://github.com/mingfong297/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)
 
-[mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738)
+[mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
 <sub>[العربية](#العربية) · [English](#english) · [简体中文](#zh) · [हिन्दी](#hi) · [Español](#es)</sub>
 
@@ -42,7 +42,7 @@
 لو ظهرت لك رسالة **Windows protected your PC**: اضغط **More info** ثم **Run anyway**.
 
 ### تواصل معنا
-الموقع: [mtguardpc.com](https://mtguardpc.com) · [تيليجرام](https://t.me/Mok3comTimeGuardNews) · [واتساب](https://wa.me/mok3com) · [فيسبوك](https://www.facebook.com/profile.php?id=61596792152738)
+الموقع: [mtguardpc.com](https://mtguardpc.com) · [تيليجرام](https://t.me/Mok3comTimeGuardNews) · [واتساب](https://wa.me/mok3com) · [فيسبوك](https://www.facebook.com/profile.php?id=61596792152738) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
 ### صور من البرنامج
 <table>
@@ -89,7 +89,7 @@ A family care program for **Windows** PCs. It helps you manage your children's c
 If Windows shows **Windows protected your PC**, click **More info**, then **Run anyway**.
 
 ### Contact
-Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738)
+Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
 ### Screenshots
 <table>
@@ -136,7 +136,7 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 如果 Windows 显示 **Windows protected your PC**，请点击 **More info**，然后点击 **Run anyway**。
 
 ### 联系我们
-网站: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738)
+网站: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
 ### 程序截图（界面为英文）
 <table>
@@ -183,7 +183,7 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 अगर Windows में **Windows protected your PC** दिखे, तो **More info** पर क्लिक करें, फिर **Run anyway** पर।
 
 ### संपर्क
-वेबसाइट: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738)
+वेबसाइट: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
 ### प्रोग्राम के स्क्रीनशॉट (इंटरफ़ेस अंग्रेज़ी में)
 <table>
@@ -230,7 +230,7 @@ Un programa de cuidado familiar para PC con **Windows**. Te ayuda a organizar el
 Si Windows muestra **Windows protected your PC**, haz clic en **More info** y luego en **Run anyway**.
 
 ### Contacto
-Sitio web: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738)
+Sitio web: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
 ### Capturas del programa (interfaz en inglés)
 <table>
