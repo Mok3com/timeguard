@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="web-root">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mok3com TimeGuard — Smart Family Screen Time &amp; Parental Care</title>
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="preload" href="fonts/cairo-700-arabic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/cairo-400-arabic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/manrope-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-logo"><img src="images/logo.png" alt="Mok3com TimeGuard" /></span>
+        <span class="brand-text">
+          <strong>Mok3com TimeGuard</strong>
+          <span id="nav-tag">الرقابة الأبوية الذكية</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#features" id="nav-feat">المميزات</a>
+        <a href="#tour" id="nav-tour">جولة بالصور</a>
+        <a href="#how" id="nav-how">طريقة العمل</a>
+        <a href="#plans" id="nav-plans">المجاني و Pro</a>
+        <a href="#guides" id="nav-guides">أدلة الاستخدام</a>
+        <a href="#faq" id="nav-faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button id="btn-lang" type="button" class="btn btn-outline btn-lang">English</button>
+        <button id="nav-toggle" type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-progress"><i id="nav-progress-bar"></i></div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <span class="hero-glow" aria-hidden="true"></span>
+      <span class="hero-glow hero-glow--mint" aria-hidden="true"></span>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge" id="hero-badge">🛡️ رعاية أسرية ذكية لأجهزة ويندوز</div>
+          <h1 id="hero-title">نظّم وقت أطفالك على الكمبيوتر وراقبهم بأمان وهدوء — من البيت أو من هاتفك</h1>
+          <p id="hero-sub" class="hero-sub">برنامج متكامل يجمع بين تنظيم ساعات اللعب والدراسة، حظر البرامج والمواقع الضارة، استراحات الصلاة والعين مع الأذان، البث الحي والتحكم عن بُعد، وإدارة البرامج العاملة لحظياً بدون أي تعقيد.</p>
+          <div class="hero-btns">
+            <a href="#tour" class="btn btn-primary" id="hero-cta-tour">🖼️ استكشف كل الأدوات بالصور</a>
+            <a href="downloads/Mok3com_TimeGuard_User_Guide_AR.pdf" download class="btn btn-ok" id="hero-cta-pdf">📥 تحميل دليل الاستخدام PDF</a>
+          </div>
+          <div class="hero-stats" id="hero-stats">
+            <div><b>14</b><span>شاشة وأداة متكاملة</span></div>
+            <div><b>30</b><span>يوم تجربة مجانية كاملة</span></div>
+            <div><b>2</b><span>لغة عربية وإنجليزية فورية</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="shot">
+            <img id="hero-img" src="images/ar/01_dashboard_analytics.png" alt="Mok3com TimeGuard Dashboard" width="1440" height="900" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANIMATED PRODUCT BANNER (in flow, never overlaps content) -->
+    <section class="banner-wrap">
+      <div class="container">
+        <div class="promo-banner" id="promo-banner">
+          <div class="promo-main">
+            <span class="promo-mark" aria-hidden="true"><img src="images/logo.png" alt="" /></span>
+            <div class="promo-copy">
+              <strong>Mok3com TimeGuard</strong>
+              <div class="marquee" id="promo-marquee">
+                <div class="marquee-track" id="promo-track"></div>
+              </div>
+            </div>
+          </div>
+          <a href="#tour" class="btn btn-primary promo-cta" id="promo-cta">🖼️ استكشف كل الأدوات بالصور</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY HIGHLIGHTS -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="feat-title">كل ما يحتاجه الوالدان في برنامج واحد مريح للعين</h2>
+          <p id="feat-sub">وصف واضح ومباشر لكل أداة في البرنامج ومكان وجودها — مصممة للأسر والآباء والأمهات.</p>
+        </div>
+        <div class="cards-3" id="highlights-grid"></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 14-SCREEN TOUR -->
+    <section id="tour" class="section alt">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="tour-title">جولة مصوّرة كاملة داخل جميع أقسام البرنامج</h2>
+          <p id="tour-sub">اضغط على أي شاشة لتكبير الصورة وقراءة الشرح الواضح لمكان الأداة وطريقة استخدامها.</p>
+        </div>
+
+        <div class="filter-tabs" id="filter-tabs">
+          <button class="ftab active" data-cat="all" id="f-all">عرض الكل (14)</button>
+          <button class="ftab" data-cat="daily" id="f-daily">الوقت والحسابات (4)</button>
+          <button class="ftab" data-cat="protection" id="f-prot">الحماية والمتصفح (4)</button>
+          <button class="ftab" data-cat="remote" id="f-rem">الهاتف والتحكم عن بُعد (6)</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="how-title">ابدأ في 3 خطوات بسيطة جداً</h2>
+          <p id="how-sub">لا يتطلب أي خبرة سابقة — كل الإعدادات جاهزة ومشروحة بالعربية والإنجليزية.</p>
+        </div>
+        <div class="cards-3 steps-grid" id="steps-grid"></div>
+      </div>
+    </section>
+
+    <!-- FREE VS PRO -->
+    <section id="plans" class="section alt">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="plans-title">حماية محلية مجانية للأبد — ومميزات سحابية متكاملة مع Pro</h2>
+          <p id="plans-sub">ابدأ بتجربة مجانية كاملة لجميع المزايا لمدة 30 يوماً دون قيود.</p>
+        </div>
+        <div class="split-plans" id="plans-grid"></div>
+      </div>
+    </section>
+
+    <!-- GUIDES DOWNLOAD -->
+    <section id="guides" class="section">
+      <div class="container">
+        <div class="guide-banner">
+          <div class="guide-copy">
+            <h2 id="guides-title">📘 حمّل دليل المستخدم المصوّر بالكامل (PDF)</h2>
+            <p id="guides-sub">كتيّب عملي أنيق مرفق به جميع الصور المرقّمة والخطوات المشروحة — جاهز للإرسال مع كل نسخة أو للاحتفاظ به على جهازك وهاتفك.</p>
+          </div>
+          <div class="guide-btns">
+            <a href="downloads/Mok3com_TimeGuard_User_Guide_AR.pdf" download class="btn btn-primary" id="dl-ar">📥 الدليل العربي PDF</a>
+            <a href="downloads/Mok3com_TimeGuard_User_Guide_EN.pdf" download class="btn btn-ok" id="dl-en">📥 English User Guide PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section alt">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="faq-title">الأسئلة الشائعة للآباء والأمهات</h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-inner">
+      <div class="brand foot-brand">
+        <span class="brand-logo"><img src="images/logo.png" alt="Logo" /></span>
+        <span class="foot-text">Mok3com TimeGuard — <span id="foot-desc">الرقابة الأبوية الذكية وتنظيم وقت العائلة</span></span>
+      </div>
+      <div class="foot-links">
+        <a href="downloads/Mok3com_TimeGuard_User_Guide_AR.pdf" download>PDF AR</a>
+        <a href="downloads/Mok3com_TimeGuard_User_Guide_EN.pdf" download>PDF EN</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lb-card">
+      <button id="lb-close" type="button" class="lb-close">✕</button>
+      <div class="lb-stage">
+        <img id="lb-img" src="" alt="" />
+        <button id="lb-prev" type="button" class="lb-nav lb-prev" aria-label="Previous">‹</button>
+        <button id="lb-next" type="button" class="lb-nav lb-next" aria-label="Next">›</button>
+      </div>
+      <div class="lb-meta">
+        <div class="lb-meta-top">
+          <div class="lb-where" id="lb-where"></div>
+          <span class="lb-count" id="lb-count"></span>
+        </div>
+        <h3 id="lb-title"></h3>
+        <p id="lb-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/aos.js"></script>
+  <script src="vendor/countUp.umd.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
