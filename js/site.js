@@ -28,11 +28,11 @@
   /* ---------- copy (unchanged from the original site) ---------- */
   var UI = {
     ar: {
-      navTag: 'الرقابة الأبوية الذكية',
+      navTag: 'رعاية أسرية ذكية',
       navFeat: 'المميزات', navTour: 'جولة بالصور', navHow: 'طريقة العمل',
       navPlans: 'المحلي و Pro', navGuides: 'أدلة الاستخدام', navFaq: 'الأسئلة الشائعة',
       heroBadge: '🛡️ رعاية أسرية ذكية لأجهزة ويندوز',
-      heroTitle: 'نظّم وقت أطفالك على الكمبيوتر وراقبهم بأمان وهدوء — من البيت أو من هاتفك',
+      heroTitle: 'نظّم وقت أطفالك على الكمبيوتر واطمن عليهم بأمان وهدوء، من البيت أو من أي مكان',
       heroSub: 'برنامج متكامل يجمع بين تنظيم ساعات اللعب والدراسة، حظر البرامج والمواقع الضارة، استراحات الصلاة والعين مع الأذان، البث الحي والتحكم عن بُعد، وإدارة البرامج العاملة لحظياً بدون أي تعقيد.',
       heroCtaTour: '🖼️ استكشف كل الأدوات بالصور',
       heroCtaPdf: '📥 تحميل دليل الاستخدام PDF',
@@ -47,10 +47,10 @@
       plansTitle: 'حماية محلية تعمل بعد التجربة — ومميزات سحابية متكاملة مع Pro',
       plansSub: 'ابدأ بتجربة كاملة لكل المزايا لمدة 30 يوماً، وبعدها يظل البرنامج يعمل دون اتصال بالإنترنت وبدون الخدمات السحابية والذكاء الاصطناعي.',
       guidesTitle: '📘 حمّل دليل المستخدم المصوّر بالكامل (PDF)',
-      guidesSub: 'كتيّب عملي أنيق مرفق به جميع الصور المرقّمة والخطوات المشروحة — جاهز للإرسال مع كل نسخة أو للاحتفاظ به على جهازك وهاتفك.',
+      guidesSub: 'كتيّب عملي أنيق مرفق به جميع الصور المرقّمة والخطوات المشروحة — جاهز للإرسال مع كل نسخة أو للاحتفاظ به على جهازك.',
       dlAr: '📥 الدليل العربي PDF', dlEn: '📥 English User Guide PDF',
       faqTitle: 'الأسئلة الشائعة للآباء والأمهات',
-      footDesc: 'الرقابة الأبوية الذكية وتنظيم وقت العائلة',
+      footDesc: 'رعاية أسرية ذكية وتنظيم وقت العائلة',
       a11yMenu: 'القائمة', a11yPrev: 'السابق', a11yNext: 'التالي',
       navContact: 'تواصل', navLegal: 'قانوني',
       metaTitle: 'Mok3com TimeGuard — برنامج رقابة أبوية لويندوز',
@@ -83,7 +83,7 @@
       navFeat: 'Features', navTour: 'Visual Tour', navHow: 'How It Works',
       navPlans: 'Local vs Pro', navGuides: 'User Guides', navFaq: 'FAQ',
       heroBadge: '🛡️ Smart Family Care for Windows PCs',
-      heroTitle: 'Guide Your Children’s Screen Time & Monitor Safely — At Home or From Your Phone',
+      heroTitle: 'Guide Your Children’s Screen Time Safely, At Home or Anywhere',
       heroSub: 'An all-in-one family suite with daily time limits, app & website blocking, prayer & eye-rest breaks with Adhan, smooth live screen viewing, and instant running-app controls.',
       heroCtaTour: '🖼️ Explore All Tools Visually',
       heroCtaPdf: '📥 Download PDF User Guide',
@@ -135,8 +135,8 @@
     { ic: '⏱️', arT: 'تنظيم الوقت والجدول المرن', arD: 'تحديد رصيد يومي وساعات مسموحة لكل يوم، مع أزرار فورية لزيادة أو خصم الوقت وحماية رصيد الطفل عند الخمول.', enT: 'Daily Time & 7×24 Schedule', enD: 'Set daily minute allowances and custom day schedules, with one-click bonus/deduct buttons.' },
     { ic: '🕌', arT: 'وقفات الصلاة والراحة مع الأذان', arD: 'توقف تلقائي مريح للعين وللصلوات الخمس بصوت الشيخ مشاري العفاسي أو أي ملف صوتي تختاره، مع زر استكمال واضح.', enT: 'Prayer & Health Breaks + Adhan', enD: 'Automatic gentle pauses for daily prayers with built-in Mishary Alafasy Adhan or custom audio.' },
     { ic: '🚫', arT: 'حظر الألعاب والمواقع والإضافات', arD: 'امنع برامج أو خصص لها دقائق محددة يومياً، واحمِ التصفح عبر إضافة المتصفح وتبويب التركيز الدراسي.', enT: 'App, Web & Browser Protection', enD: 'Block or time-limit any game, filter unsafe sites, and pin a focus study tab inside browsers.' },
-    { ic: '⚡', arT: 'مدير المهام الحي للويندوز', arD: 'شاهد كل البرامج المفتوحة الآن على جهاز الطفل وأغلقها أو احظرها فوراً من الكمبيوتر أو من المتصفح أو التليجرام.', enT: 'Live Windows Task Manager', enD: 'Inspect running programs in real time on local or remote PCs and close or block any app immediately.' },
-    { ic: '🖥️', arT: 'أجهزة العائلة والبث المباشر السريع', arD: 'اربط أجهزة أبنائك عبر حساب العائلة أو بالاتصال السريع برقم 9 أرقام وشاهد الشاشة وتحكم بها بسلاسة فائقة.', enT: 'Family Sync & 9-Digit Quick Connect', enD: 'Manage all family PCs or connect instantly with a 9-digit Desk ID for smooth mouse & keyboard control.' },
+    { ic: '⚡', arT: 'مدير المهام الحي للويندوز', arD: 'اعرض كل البرامج المفتوحة الآن على جهاز الطفل وأغلقها أو احظرها فوراً من الكمبيوتر أو من المتصفح أو التليجرام.', enT: 'Live Windows Task Manager', enD: 'Inspect running programs in real time on local or remote PCs and close or block any app immediately.' },
+    { ic: '🖥️', arT: 'أجهزة العائلة والبث المباشر السريع', arD: 'اربط أجهزة أبنائك عبر حساب العائلة أو بالاتصال السريع برقم 9 أرقام وبثّ الشاشة الحية وتحكم بها بسلاسة فائقة.', enT: 'Family Sync & 9-Digit Quick Connect', enD: 'Manage all family PCs or connect instantly with a 9-digit Desk ID for smooth mouse & keyboard control.' },
     { ic: '📱', arT: 'تليجرام، الويب، والمساعد الذكي AI', arD: 'تحكّم الكامل عن بُعد عبر بوت التليجرام أو لوحة الويب، أو اسأل المساعد الذكي بالعربية والإنجليزية.', enT: 'Telegram, Web & Smart AI', enD: 'Manage limits, snapshots, and running apps directly from Telegram, a web browser, or AI chat.' }
   ];
 
@@ -145,11 +145,11 @@
     { cat: 'remote', file: '02_family_devices_quickconnect.png', arW: 'أجهزة العائلة', enW: 'Family Devices', arT: 'ربط أجهزة العائلة أو الاتصال السريع بـ 9 أرقام', enT: 'Family Account Sync & 9-Digit Quick Connect', arD: 'اربط كل أجهزة الأبناء بحساب واحد يتحدث تلقائياً، أو اتصل فوراً برقم 9 أرقام بدون تسجيل حساب.', enD: 'Sync family PCs automatically or connect instantly to any PC using a 9-digit Desk ID.' },
     { cat: 'daily', file: '03_accounts_time_limits.png', arW: 'الحسابات والوقت', enW: 'Accounts & Time', arT: 'تمييز حساب الطفل عن الأب + الجدول الأسبوعي', enT: 'Child vs Parent Role & 7×24 Schedule', arD: 'اجعل حسابك حراً كوالد، وحدد ساعات السماح والرصيد اليومي والاستراحات الصحية لحساب كل طفل.', enD: 'Keep parent accounts unrestricted while setting daily limits and health breaks per child.' },
     { cat: 'protection', file: '04_restrictions_shields.png', arW: 'البرامج والمواقع', enW: 'Apps & Sites', arT: 'حظر الألعاب أو تحديد دقائق لها + حظر المواقع', enT: 'Block / Limit Games & Filter Websites', arD: 'تحكّم في أي لعبة أو برنامج بالمنع الدائم أو بوقت يومي محدد مع قائمة المواقع والكلمات المحجوبة.', enD: 'Assign permanent blocks or daily minute caps to any game plus website & keyword filters.' },
-    { cat: 'protection', file: '05_live_task_manager.png', arW: 'مدير المهام الحي', enW: 'Live Task Manager', arT: 'عرض البرامج العاملة الآن وإغلاقها لحظياً', enT: 'View & Close Running Windows Programs Live', arD: 'شاهد التطبيقات المفتوحة حالياً واستهلاكها وأغلق أي برنامج بنقرة واحدة أو احظره عن الطفل.', enD: 'See active apps in real time, close single or all instances, or block them for your child.' },
+    { cat: 'protection', file: '05_live_task_manager.png', arW: 'مدير المهام الحي', enW: 'Live Task Manager', arT: 'عرض البرامج العاملة الآن وإغلاقها لحظياً', enT: 'View & Close Running Windows Programs Live', arD: 'اعرض التطبيقات المفتوحة حالياً واستهلاكها وأغلق أي برنامج بنقرة واحدة أو احظره عن الطفل.', enD: 'See active apps in real time, close single or all instances, or block them for your child.' },
     { cat: 'protection', file: '06_browser_ext_adhan.png', arW: 'إضافة المتصفح والأذان', enW: 'Browser Ext & Adhan', arT: 'تبويب التركيز، جودة الفيديو، وصوت الأذان', enT: 'Focus Tab, Video Quality & Prayer Adhan', arD: 'ثبّت درساً محدداً في المتصفح، قلّل جودة الفيديو تلقائياً، واضبط صوت الأذان للشيخ مشاري العفاسي.', enD: 'Pin a study lesson, cap YouTube video quality, protect the extension, and set Adhan audio.' },
     { cat: 'remote', file: '07_telegram_cloud.png', arW: 'تليجرام والسحابة', enW: 'Telegram & Cloud', arT: 'ربط بوت تليجرام ورابط اللوحة السحابية', enT: 'Telegram Bot Pairing & Cloud Web URL', arD: 'اربط تليجرام عبر رمز التحقق لتستلم التنبيهات ورابط لوحة الويب للتحكم من أي مكان.', enD: 'Pair Telegram with a verification code to receive alerts and your Cloud Web Dashboard link.' },
     { cat: 'remote', file: '08_ai_assistant.png', arW: 'المساعد الذكي AI', enW: 'AI Assistant', arT: 'مساعد ذكي يدير الوقت والبرامج بموافقتك', enT: 'Smart AI Assistant With Parent Approval', arD: 'اسأل عن حالة طفلك والبرامج المفتوحة الآن واطلب تعديلات بلغة طبيعية مع تأكيدك قبل التنفيذ.', enD: 'Ask about child activity or open apps in plain language and confirm proposed actions.' },
-    { cat: 'remote', file: '09_live_screen_control.png', arW: 'مراقبة الشاشة', enW: 'Live Screen', arT: 'بث حي سريع والتحكم الكامل بالماوس والكيبورد', enT: '30 FPS Live Stream & Remote Mouse/Keyboard', arD: 'شاهد الشاشة بسلاسة مع تحكم فوري في الجودة، نافذة التكبير، وحفظ اللقطات.', enD: 'Enjoy smooth live screen viewing with on-the-fly quality switching and full remote input.' },
+    { cat: 'remote', file: '09_live_screen_control.png', arW: 'البث الحي للشاشة', enW: 'Live Screen', arT: 'بث حي سريع والتحكم الكامل بالماوس والكيبورد', enT: '30 FPS Live Stream & Remote Mouse/Keyboard', arD: 'بثّ الشاشة بسلاسة مع تحكم فوري في الجودة، نافذة التكبير، وحفظ اللقطات.', enD: 'Enjoy smooth live screen viewing with on-the-fly quality switching and full remote input.' },
     { cat: 'daily', file: '10_themes_floating_island.png', arW: 'المظاهر والويدجيت', enW: 'Themes & Island', arT: 'ثيمات متعددة والجزيرة العائمة الذكية', enT: 'Custom Themes & Floating Countdown Island', arD: 'بدّل المظهر فوراً بدون وميض، وخصص شريط الوقت المتبقي وموعد الصلاة للطفل.', enD: 'Switch dark/light themes smoothly and customize the child’s floating timer bar.' },
     { cat: 'daily', file: '11_settings_updates.png', arW: 'الإعدادات والتحديثات', enW: 'Settings & Updates', arT: 'وقفات الصلاة، الأمان، والتحديثات', enT: 'Prayer Breaks, Console Lock & Updates', arD: 'اضبط مدينتك لمواقيت الصلاة، فعّل القفل التلقائي لنافذة الوالد، وتابع التحديثات.', enD: 'Configure prayer city, auto-lock for the admin window, wellness alerts & updates.' },
     { cat: 'remote', file: '12_pro_license_phone_links.png', arW: 'الترخيص Pro والروابط', enW: 'Pro License & Links', arT: 'التجربة، تفعيل Pro وروابط اللوحة', enT: '30-Day Trial, Pro Key & Dashboard Links', arD: 'فعّل النسخة الكاملة بسهولة واحصل على روابط مباشرة للوحة التحكم حتى بدون استخدام تليجرام.', enD: 'Activate Pro effortlessly and receive direct dashboard links without Telegram.' },
@@ -160,7 +160,7 @@
   var STEPS = [
     { ic: '1️⃣', arT: 'ثبّت البرنامج وحدد حسابات الأبناء', arD: 'شغّل المثبّت مرة واحدة، ثم حدد حسابات أطفالك من «الحسابات والوقت» واضبط ساعات اليوم المسموحة.', enT: 'Install & Select Child Accounts', enD: 'Run the installer once, open "Accounts & Time" to pick child accounts, and set daily limits.' },
     { ic: '2️⃣', arT: 'أضف الحماية والإضافة وتليجرام (اختياري)', arD: 'فعّل حظر البرامج والمواقع، ركّب إضافة المتصفح لمتابعة الزيارات، واربط تليجرام أو حساب العائلة.', enT: 'Enable Shields & Connect', enD: 'Turn on app/web blocking, add the browser extension, and connect Telegram or your Family Account.' },
-    { ic: '3️⃣', arT: 'تابع وتحكم براحة بال من أي مكان', arD: 'راقب الوقت والزيارات والبرامج العاملة وأغلق أي تطبيق أو امنح وقتاً إضافياً خلال ثوانٍ.', enT: 'Monitor & Manage Effortlessly', enD: 'Track daily usage, view live screen or active apps, and reward bonus time in seconds.' }
+    { ic: '3️⃣', arT: 'تابع وتحكم براحة بال من أي مكان', arD: 'أدر الوقت والزيارات والبرامج العاملة وأغلق أي تطبيق أو امنح وقتاً إضافياً خلال ثوانٍ.', enT: 'Manage It All With Peace of Mind', enD: 'Track daily usage, view live screen or active apps, and reward bonus time in seconds.' }
   ];
 
   var FAQS = [
