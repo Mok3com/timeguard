@@ -5,7 +5,7 @@
 # Mok3com TimeGuard
 ### رعاية أسرية ذكية &nbsp;|&nbsp; Smart family care for Windows PCs
 
-[**⬇ تحميل البرنامج لويندوز &nbsp;|&nbsp; Download for Windows**](https://github.com/mingfong297/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)
+[**⬇ تحميل البرنامج لويندوز &nbsp;|&nbsp; Download for Windows**](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)
 
 [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/profile.php?id=61596792152738) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
@@ -37,7 +37,7 @@
 - تجربة كاملة لكل المزايا لمدة **30 يوماً**، وبعدها البرنامج بيفضل شغّال بدون إنترنت.
 
 ### التحميل
-**[⬇ حمّل Mok3com.TimeGuard.Setup.exe](https://github.com/mingfong297/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**[⬇ حمّل Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
 لو ظهرت لك رسالة **Windows protected your PC**: اضغط **More info** ثم **Run anyway**.
 
@@ -84,7 +84,7 @@ A family care program for **Windows** PCs. It helps you manage your children's c
 - A full 30-day trial of every feature, then it keeps working offline.
 
 ### Download
-**[⬇ Download Mok3com.TimeGuard.Setup.exe](https://github.com/mingfong297/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**[⬇ Download Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
 If Windows shows **Windows protected your PC**, click **More info**, then **Run anyway**.
 
@@ -131,7 +131,7 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 - **程序界面语言为阿拉伯语和英语。** 本页提供多种语言仅为方便介绍。
 
 ### 下载
-**[⬇ 下载 Mok3com.TimeGuard.Setup.exe](https://github.com/mingfong297/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**[⬇ 下载 Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
 如果 Windows 显示 **Windows protected your PC**，请点击 **More info**，然后点击 **Run anyway**。
 
@@ -178,7 +178,7 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 - **प्रोग्राम का इंटरफ़ेस अरबी और अंग्रेज़ी में है।** यह पेज अलग-अलग भाषाओं में केवल परिचय के लिए है।
 
 ### डाउनलोड
-**[⬇ Mok3com.TimeGuard.Setup.exe डाउनलोड करें](https://github.com/mingfong297/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**[⬇ Mok3com.TimeGuard.Setup.exe डाउनलोड करें](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
 अगर Windows में **Windows protected your PC** दिखे, तो **More info** पर क्लिक करें, फिर **Run anyway** पर।
 
@@ -225,7 +225,7 @@ Un programa de cuidado familiar para PC con **Windows**. Te ayuda a organizar el
 - **La interfaz del programa está en árabe e inglés.** Esta página está en varios idiomas solo para presentarlo.
 
 ### Descarga
-**[⬇ Descargar Mok3com.TimeGuard.Setup.exe](https://github.com/mingfong297/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**[⬇ Descargar Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
 
 Si Windows muestra **Windows protected your PC**, haz clic en **More info** y luego en **Run anyway**.
 
