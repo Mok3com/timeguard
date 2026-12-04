@@ -5,14 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Mok3com TimeGuard — Smart Family Screen Time &amp; Parental Care</title>
   <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="برنامج رقابة أبوية لويندوز: تنظيم وقت الكمبيوتر، حظر البرامج والمواقع، استراحات الصلاة والراحة، بث حي وتحكم من الهاتف، وإدارة البرامج العاملة لحظياً." />
+  <link rel="canonical" href="https://mingfong297.github.io/timeguard/" />
+  <link rel="alternate" hreflang="ar" href="https://mingfong297.github.io/timeguard/?lang=ar" />
+  <link rel="alternate" hreflang="en" href="https://mingfong297.github.io/timeguard/?lang=en" />
+  <link rel="alternate" hreflang="x-default" href="https://mingfong297.github.io/timeguard/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mok3com TimeGuard" />
+  <meta property="og:title" content="Mok3com TimeGuard — برنامج رقابة أبوية لويندوز" />
+  <meta property="og:description" content="نظّم وقت أطفالك على الكمبيوتر بأمان وهدوء: حدود يومية، حظر البرامج والمواقع، استراحات الصلاة، بث حي وتحكم من الهاتف." />
+  <meta property="og:url" content="https://mingfong297.github.io/timeguard/" />
+  <meta property="og:image" content="https://mingfong297.github.io/timeguard/images/en/01_dashboard_analytics.png" />
+  <meta property="og:image:width" content="1440" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="Mok3com TimeGuard dashboard on Windows" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mok3com TimeGuard — برنامج رقابة أبوية لويندوز" />
+  <meta name="twitter:description" content="نظّم وقت أطفالك على الكمبيوتر بأمان وهدوء: حدود يومية، حظر البرامج والمواقع، استراحات الصلاة، بث حي وتحكم من الهاتف." />
+  <meta name="twitter:image" content="https://mingfong297.github.io/timeguard/images/en/01_dashboard_analytics.png" />
   <link rel="icon" type="image/png" href="images/logo.png" />
   <link rel="preload" href="fonts/cairo-700-arabic.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/cairo-400-arabic.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/manrope-700-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="fonts/fonts.css" />
   <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Mok3com TimeGuard",
+    "alternateName": "TimeGuard",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "inLanguage": ["ar", "en"],
+    "url": "https://mingfong297.github.io/timeguard/",
+    "description": "Parental-control software for Windows PCs: daily screen-time limits, app and website blocking, prayer and health breaks, live screen viewing and remote controls from the phone.",
+    "image": "https://mingfong297.github.io/timeguard/images/en/01_dashboard_analytics.png",
+    "screenshot": "https://mingfong297.github.io/timeguard/images/en/01_dashboard_analytics.png",
+    "publisher": { "@type": "Organization", "name": "Mok3com" }
+  }
+  </script>
 </head>
 <body>
+  <!-- FIXED DOWNLOAD BAR (stays at the very top while scrolling) -->
+  <div class="dlbar" id="dlbar">
+    <div class="container dlbar-inner">
+      <span class="dlbar-tag" id="dlbar-tag">🪟 نسخة ويندوز</span>
+      <span class="dlbar-text" id="dlbar-text">جرّب Mok3com TimeGuard كامل المزايا 30 يوماً</span>
+      <a class="dlbar-btn" id="dlbar-btn" href="https://www.mediafire.com/file/jkjv6moib9geikk/Mok3com.TimeGuard.Setup.exe/file" target="_blank" rel="noopener noreferrer">
+        <span class="dl-ico" aria-hidden="true">⬇</span><span id="dlbar-btn-t">تحميل البرنامج</span>
+      </a>
+      <button class="dlbar-close" id="dlbar-close" type="button" aria-label="إغلاق الشريط">✕</button>
+    </div>
+  </div>
+
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
@@ -30,9 +78,11 @@
         <a href="#plans" id="nav-plans">المجاني و Pro</a>
         <a href="#guides" id="nav-guides">أدلة الاستخدام</a>
         <a href="#faq" id="nav-faq">الأسئلة الشائعة</a>
+        <a href="legal.html" id="nav-legal">قانوني</a>
       </nav>
 
       <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary btn-contact" id="nav-contact">تواصل</a>
         <button id="btn-lang" type="button" class="btn btn-outline btn-lang">English</button>
         <button id="nav-toggle" type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
           <span></span><span></span><span></span>
@@ -130,6 +180,25 @@
     </section>
 
     <!-- FREE VS PRO -->
+
+    <!-- IN-FLOW DOWNLOAD BANNER (small, animates in as you scroll past) -->
+    <section class="dlband-wrap" aria-labelledby="dlb-title">
+      <div class="container">
+        <div class="dlband" id="dlband">
+          <span class="dlband-glow" aria-hidden="true"></span>
+          <span class="dlband-mark" aria-hidden="true"><img src="images/logo.png" alt="" width="52" height="52" loading="lazy" /></span>
+          <div class="dlband-copy">
+            <strong id="dlb-title">جاهز تجرّبه على جهازك؟</strong>
+            <span id="dlb-sub">نسخة ويندوز — تثبيت بخطوة واحدة، وتجربة كاملة لكل المزايا لمدة 30 يوماً.</span>
+          </div>
+          <a class="btn btn-dl" id="dlb-cta" href="https://www.mediafire.com/file/jkjv6moib9geikk/Mok3com.TimeGuard.Setup.exe/file" target="_blank" rel="noopener noreferrer">
+            <span class="dl-ico" aria-hidden="true">⬇</span><span id="dlb-cta-t">تحميل البرنامج الآن</span>
+          </a>
+        </div>
+        <p class="dlband-note" id="dlb-note">يفتح رابط التحميل في نافذة جديدة.</p>
+      </div>
+    </section>
+
     <section id="plans" class="section alt">
       <div class="container">
         <div class="sec-head">
@@ -157,6 +226,43 @@
     </section>
 
     <!-- FAQ -->
+
+    <!-- CONTACT / ORDERS -->
+    <section id="contact" class="section contact-sec">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="contact-title">للطلب والتفاصيل والتفعيل</h2>
+          <p id="contact-sub">لو عندك سؤال عن مزايا البرنامج، أو محتاج تعرف طريقة الشراء أو تفعيل نسخة Pro، كلّمنا من القناة اللي تناسبك.</p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <span class="contact-ico" aria-hidden="true">💬</span>
+            <h3 id="contact-c1-t">سؤال عن المزايا أو طريقة الشراء</h3>
+            <p id="contact-c1-d">اسأل عن أي أداة في البرنامج، أو اطلب تفاصيل النسخة الكاملة والتفعيل.</p>
+            <a class="btn btn-primary" id="contact-cta" href="#" data-placeholder="contact-channel" rel="noopener">
+              <span class="dl-ico" aria-hidden="true">✉</span><span id="contact-cta-t">تواصل معنا</span><span class="ph-tag" id="contact-cta-tag">قريباً</span>
+            </a>
+          </article>
+          <article class="contact-card">
+            <span class="contact-ico" aria-hidden="true">📥</span>
+            <h3 id="contact-c2-t">نسخة ويندوز جاهزة للتجربة</h3>
+            <p id="contact-c2-d">نزّل البرنامج وجرّب كل المزايا 30 يوماً، وبعدها تفضل أدوات الحماية المحلية تعمل.</p>
+            <a class="btn btn-ok" id="contact-dl" href="https://www.mediafire.com/file/jkjv6moib9geikk/Mok3com.TimeGuard.Setup.exe/file" target="_blank" rel="noopener noreferrer">
+              <span class="dl-ico" aria-hidden="true">⬇</span><span id="contact-dl-t">تحميل البرنامج</span>
+            </a>
+          </article>
+          <article class="contact-card">
+            <span class="contact-ico" aria-hidden="true">📣</span>
+            <h3 id="contact-c3-t">صفحة البرنامج على فيسبوك</h3>
+            <p id="contact-c3-d">تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.</p>
+            <a class="btn btn-outline" id="contact-fb" href="#" data-placeholder="facebook-page" rel="noopener">
+              <span class="dl-ico" aria-hidden="true">f</span><span id="contact-fb-t">صفحة فيسبوك</span><span class="ph-tag" id="contact-fb-tag">قريباً</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="faq" class="section alt">
       <div class="container">
         <div class="sec-head">
@@ -176,6 +282,8 @@
       <div class="foot-links">
         <a href="downloads/Mok3com_TimeGuard_User_Guide_AR.pdf" download>PDF AR</a>
         <a href="downloads/Mok3com_TimeGuard_User_Guide_EN.pdf" download>PDF EN</a>
+        <a href="#contact" id="foot-contact">تواصل معنا</a>
+        <a href="legal.html" id="foot-legal">الإخلاء القانوني</a>
       </div>
     </div>
   </footer>

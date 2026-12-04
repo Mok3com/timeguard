@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mingfong297.github.io/timeguard/sitemap.xml

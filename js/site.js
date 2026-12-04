@@ -10,7 +10,17 @@
   var root = document.documentElement;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  var lang = 'ar';
+  function initialLang() {
+    try {
+      var q = (location.search.match(/[?&]lang=(ar|en)\b/) || [])[1];
+      if (q) return q;
+      var saved = window.localStorage.getItem('tg-lang');
+      if (saved === 'ar' || saved === 'en') return saved;
+    } catch (e) {}
+    return 'ar';
+  }
+
+  var lang = initialLang();
   var activeCat = 'all';
   var currentList = [];
   var lbIndex = 0;
@@ -41,7 +51,31 @@
       dlAr: '📥 الدليل العربي PDF', dlEn: '📥 English User Guide PDF',
       faqTitle: 'الأسئلة الشائعة للآباء والأمهات',
       footDesc: 'الرقابة الأبوية الذكية وتنظيم وقت العائلة',
-      a11yMenu: 'القائمة', a11yPrev: 'السابق', a11yNext: 'التالي'
+      a11yMenu: 'القائمة', a11yPrev: 'السابق', a11yNext: 'التالي',
+      navContact: 'تواصل', navLegal: 'قانوني',
+      metaTitle: 'Mok3com TimeGuard — برنامج رقابة أبوية لويندوز',
+      metaDesc: 'برنامج رقابة أبوية لويندوز: تنظيم وقت الكمبيوتر، حظر البرامج والمواقع، استراحات الصلاة والراحة، بث حي وتحكم من الهاتف، وإدارة البرامج العاملة لحظياً.',
+      dlBarTag: '🪟 نسخة ويندوز',
+      dlBarText: 'جرّب Mok3com TimeGuard كامل المزايا 30 يوماً',
+      dlBarBtn: 'تحميل البرنامج',
+      dlBarClose: 'إغلاق شريط التحميل',
+      dlbTitle: 'جاهز تجرّبه على جهازك؟',
+      dlbSub: 'نسخة ويندوز — تثبيت بخطوة واحدة، وتجربة كاملة لكل المزايا لمدة 30 يوماً.',
+      dlbCta: 'تحميل البرنامج الآن',
+      dlbNote: 'يفتح رابط التحميل في نافذة جديدة.',
+      contactTitle: 'للطلب والتفاصيل والتفعيل',
+      contactSub: 'لو عندك سؤال عن مزايا البرنامج، أو محتاج تعرف طريقة الشراء أو تفعيل نسخة Pro، كلّمنا من القناة اللي تناسبك.',
+      contactC1T: 'سؤال عن المزايا أو طريقة الشراء',
+      contactC1D: 'اسأل عن أي أداة في البرنامج، أو اطلب تفاصيل النسخة الكاملة والتفعيل.',
+      contactCta: 'تواصل معنا',
+      contactC2T: 'نسخة ويندوز جاهزة للتجربة',
+      contactC2D: 'نزّل البرنامج وجرّب كل المزايا 30 يوماً، وبعدها تفضل أدوات الحماية المحلية تعمل.',
+      contactDl: 'تحميل البرنامج',
+      contactC3T: 'صفحة البرنامج على فيسبوك',
+      contactC3D: 'تابع آخر الأخبار والتحديثات من صفحة البرنامج الرسمية.',
+      contactFb: 'صفحة فيسبوك',
+      contactSoon: 'قريباً',
+      footContact: 'تواصل معنا', footLegal: 'الإخلاء القانوني'
     },
     en: {
       navTag: 'Smart Parental Care',
@@ -67,7 +101,31 @@
       dlAr: '📥 Arabic Guide PDF', dlEn: '📥 English User Guide PDF',
       faqTitle: 'Frequently Asked Questions',
       footDesc: 'Smart Family Care & Balanced Screen Time',
-      a11yMenu: 'Menu', a11yPrev: 'Previous', a11yNext: 'Next'
+      a11yMenu: 'Menu', a11yPrev: 'Previous', a11yNext: 'Next',
+      navContact: 'Contact', navLegal: 'Legal',
+      metaTitle: 'Mok3com TimeGuard — Parental Control for Windows PCs',
+      metaDesc: 'Parental-control software for Windows: daily screen-time limits, app and website blocking, prayer and health breaks, live screen viewing and remote controls from your phone.',
+      dlBarTag: '🪟 Windows build',
+      dlBarText: 'Try every Mok3com TimeGuard feature for 30 days',
+      dlBarBtn: 'Download',
+      dlBarClose: 'Dismiss download bar',
+      dlbTitle: 'Ready to run it on your own PC?',
+      dlbSub: 'Windows build — a one-step install, and a full 30-day trial of every feature.',
+      dlbCta: 'Download the program',
+      dlbNote: 'Opens the download page in a new tab.',
+      contactTitle: 'Orders, details & activation',
+      contactSub: 'Questions about what a feature does, how to buy, or how to activate a Pro copy? Reach us on whichever channel suits you.',
+      contactC1T: 'Ask about features or how to buy',
+      contactC1D: 'Ask about any tool in the program, or request details on the full version and activation.',
+      contactCta: 'Get in touch',
+      contactC2T: 'A Windows build ready to try',
+      contactC2D: 'Install it and use every feature for 30 days; the local protection tools keep working after that.',
+      contactDl: 'Download the program',
+      contactC3T: 'The program page on Facebook',
+      contactC3D: 'Follow the program’s official page for news and updates.',
+      contactFb: 'Facebook page',
+      contactSoon: 'Soon',
+      footContact: 'Contact', footLegal: 'Legal notice'
     }
   };
 
@@ -187,13 +245,13 @@
   });
 
   /* ---------- active section in the nav ---------- */
-  var sections = ['features', 'tour', 'how', 'plans', 'guides', 'faq']
+  var sections = ['features', 'tour', 'how', 'plans', 'guides', 'contact', 'faq']
     .map(function (id) { return el(id); })
     .filter(Boolean);
 
   var navFor = {
     features: 'nav-feat', tour: 'nav-tour', how: 'nav-how',
-    plans: 'nav-plans', guides: 'nav-guides', faq: 'nav-faq'
+    plans: 'nav-plans', guides: 'nav-guides', contact: 'nav-contact', faq: 'nav-faq'
   };
 
   var activeId = null;
@@ -213,7 +271,7 @@
 
     qsa('.nav-links a').forEach(function (a) { a.classList.remove('is-active'); });
     var link = id ? el(navFor[id]) : null;
-    if (link) link.classList.add('is-active');
+    if (link && link.closest && link.closest('.nav-links')) link.classList.add('is-active');
   }
   /* ---------- scroll reveal ---------- */
   var revealOn = !reduceMotion && !!window.AOS;
@@ -352,6 +410,42 @@
     el('dl-en').textContent = u.dlEn;
     el('faq-title').textContent = u.faqTitle;
     el('foot-desc').textContent = u.footDesc;
+
+    el('nav-contact').textContent = u.navContact;
+    el('nav-legal').textContent = u.navLegal;
+    el('foot-contact').textContent = u.footContact;
+    el('foot-legal').textContent = u.footLegal;
+
+    el('dlbar-tag').textContent = u.dlBarTag;
+    el('dlbar-text').textContent = u.dlBarText;
+    el('dlbar-btn-t').textContent = u.dlBarBtn;
+    el('dlbar-close').setAttribute('aria-label', u.dlBarClose);
+
+    el('dlb-title').textContent = u.dlbTitle;
+    el('dlb-sub').textContent = u.dlbSub;
+    el('dlb-cta-t').textContent = u.dlbCta;
+    el('dlb-note').textContent = u.dlbNote;
+
+    el('contact-title').textContent = u.contactTitle;
+    el('contact-sub').textContent = u.contactSub;
+    el('contact-c1-t').textContent = u.contactC1T;
+    el('contact-c1-d').textContent = u.contactC1D;
+    el('contact-cta-t').textContent = u.contactCta;
+    el('contact-c2-t').textContent = u.contactC2T;
+    el('contact-c2-d').textContent = u.contactC2D;
+    el('contact-dl-t').textContent = u.contactDl;
+    el('contact-c3-t').textContent = u.contactC3T;
+    el('contact-c3-d').textContent = u.contactC3D;
+    el('contact-fb-t').textContent = u.contactFb;
+    el('contact-cta-tag').textContent = u.contactSoon;
+    el('contact-fb-tag').textContent = u.contactSoon;
+
+    document.title = u.metaTitle;
+    setMeta('name', 'description', u.metaDesc);
+    setMeta('property', 'og:title', u.metaTitle);
+    setMeta('property', 'og:description', u.metaDesc);
+    setMeta('name', 'twitter:title', u.metaTitle);
+    setMeta('name', 'twitter:description', u.metaDesc);
 
     el('nav-toggle').setAttribute('aria-label', u.a11yMenu);
     el('lb-prev').setAttribute('aria-label', u.a11yPrev);
@@ -527,6 +621,7 @@
   /* ---------- controls ---------- */
   el('btn-lang').addEventListener('click', function () {
     lang = lang === 'ar' ? 'en' : 'ar';
+    try { window.localStorage.setItem('tg-lang', lang); } catch (e) {}
     renderDynamic();
   });
 
@@ -538,6 +633,89 @@
       refreshReveal();
     });
   });
+
+
+  /* ---------- meta tags follow the language ---------- */
+  function setMeta(attr, key, value) {
+    var node = document.querySelector('meta[' + attr + '="' + key + '"]');
+    if (node) node.setAttribute('content', value);
+  }
+
+  /* ---------- download bar ---------- */
+  var dlbar = el('dlbar');
+  var dlbarClose = el('dlbar-close');
+
+  try {
+    if (window.sessionStorage.getItem('tg-dlbar-off') === '1') {
+      document.body.classList.add('dlbar-off');
+    }
+  } catch (e) {}
+
+  dlbarClose.addEventListener('click', function () {
+    document.body.classList.add('dlbar-off');
+    try { window.sessionStorage.setItem('tg-dlbar-off', '1'); } catch (e) {}
+  });
+
+  /* ---------- ripple on buttons ---------- */
+  if (!reduceMotion) {
+    document.addEventListener('pointerdown', function (e) {
+      var btn = e.target.closest ? e.target.closest('.btn, .dlbar-btn') : null;
+      if (!btn) return;
+      var r = btn.getBoundingClientRect();
+      var size = Math.max(r.width, r.height);
+      var span = document.createElement('span');
+      span.className = 'ripple';
+      span.style.width = span.style.height = size + 'px';
+      span.style.left = (e.clientX - r.left - size / 2) + 'px';
+      span.style.top = (e.clientY - r.top - size / 2) + 'px';
+      btn.appendChild(span);
+      window.setTimeout(function () { if (span.parentNode) span.parentNode.removeChild(span); }, 640);
+    });
+  }
+
+  /* ---------- pointer tilt on feature cards ---------- */
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  if (finePointer && !reduceMotion) {
+    document.addEventListener('pointermove', function (e) {
+      var card = e.target.closest ? e.target.closest('.fcard') : null;
+      if (!card) return;
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.style.setProperty('--ty', ((px - 0.5) * 7).toFixed(2) + 'deg');
+      card.style.setProperty('--tx', ((0.5 - py) * 6).toFixed(2) + 'deg');
+      card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+      card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+    }, { passive: true });
+
+    document.addEventListener('pointerout', function (e) {
+      var card = e.target.closest ? e.target.closest('.fcard') : null;
+      if (!card) return;
+      card.style.setProperty('--tx', '0deg');
+      card.style.setProperty('--ty', '0deg');
+    }, { passive: true });
+  }
+
+  /* ---------- hero parallax ---------- */
+  if (!reduceMotion) {
+    var heroShot = document.querySelector('.hero-visual .shot');
+    var heroPar = function () {
+      if (!heroShot) return;
+      var y = window.pageYOffset || 0;
+      if (y > 900) return;
+      heroShot.style.setProperty('--par', Math.min(28, y * 0.045).toFixed(1) + 'px');
+    };
+    window.addEventListener('scroll', heroPar, { passive: true });
+    heroPar();
+  }
+
+  /* ---------- pending placeholders (contact channel / Facebook page) ---------- */
+  var phLinks = document.querySelectorAll('a[data-placeholder]');
+  for (var pi = 0; pi < phLinks.length; pi++) {
+    phLinks[pi].setAttribute('aria-disabled', 'true');
+    phLinks[pi].addEventListener('click', function (e) { e.preventDefault(); });
+  }
 
   /* ---------- go ---------- */
   renderDynamic();
