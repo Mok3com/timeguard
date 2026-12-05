@@ -5,7 +5,7 @@
 # Mok3com TimeGuard
 ### رعاية أسرية ذكية &nbsp;|&nbsp; Smart family care for Windows PCs
 
-[**⬇ تحميل البرنامج لويندوز &nbsp;|&nbsp; Download for Windows**](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)
+**قريباً · Soon**
 
 [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3comTimeGuardNews) · [WhatsApp](https://wa.me/mok3com) · [Facebook](https://www.facebook.com/mtguard/) · [mok3com@mtguardpc.com](mailto:mok3com@mtguardpc.com)
 
@@ -37,7 +37,7 @@
 - تجربة كاملة لكل المزايا لمدة **30 يوماً**، وبعدها البرنامج بيفضل شغّال بدون إنترنت.
 
 ### التحميل
-**[⬇ حمّل Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**قريباً**
 
 لو ظهرت لك رسالة **Windows protected your PC** فهي لأن المثبّت لم يُوقَّع بشهادة رقمية بعد: تحقّق من مصدر الملف وبصمة SHA-256 المنشورة في [صفحة التحميل](https://mtguardpc.com/download.html)، ثم اضغط **More info** ثم **Run anyway**. ولو أبلغ برنامج الحماية عن الملف فتوقّف ولا تُضِفه إلى الاستثناءات، وتواصل معنا على mok3com@mtguardpc.com.
 
@@ -84,7 +84,7 @@ A family care program for **Windows** PCs. It helps you manage your children's c
 - A full 30-day trial of every feature, then it keeps working offline.
 
 ### Download
-**[⬇ Download Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**Soon**
 
 If Windows shows **Windows protected your PC**, it is because the installer is not code-signed yet: check where the file came from and compare the SHA-256 checksum published on the [download page](https://mtguardpc.com/download.html), then click **More info** and **Run anyway**. If your antivirus reports the file, stop and do not add it to exceptions; contact mok3com@mtguardpc.com.
 
@@ -131,7 +131,7 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 - **程序界面语言为阿拉伯语和英语。** 本页提供多种语言仅为方便介绍。
 
 ### 下载
-**[⬇ 下载 Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**即将推出**
 
 如果 Windows 显示 **Windows protected your PC**，这是因为安装程序尚未进行代码签名：请确认文件来源，并与[下载页面](https://mtguardpc.com/download.html)公布的 SHA-256 校验值比对，然后点击 **More info** 和 **Run anyway**。如果杀毒软件报告该文件，请停止安装，不要将其加入排除项，并联系 mok3com@mtguardpc.com。
 
@@ -178,7 +178,7 @@ Website: [mtguardpc.com](https://mtguardpc.com) · [Telegram](https://t.me/Mok3c
 - **प्रोग्राम का इंटरफ़ेस अरबी और अंग्रेज़ी में है।** यह पेज अलग-अलग भाषाओं में केवल परिचय के लिए है।
 
 ### डाउनलोड
-**[⬇ Mok3com.TimeGuard.Setup.exe डाउनलोड करें](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**जल्द ही**
 
 अगर Windows में **Windows protected your PC** दिखे, तो इसका कारण यह है कि इंस्टॉलर अभी कोड-साइन नहीं है: फ़ाइल का स्रोत जाँचें और [डाउनलोड पेज](https://mtguardpc.com/download.html) पर दिए SHA-256 चेकसम से मिलाएँ, फिर **More info** और **Run anyway** पर क्लिक करें। अगर आपका एंटीवायरस इस फ़ाइल की रिपोर्ट करे, तो रुक जाएँ, इसे अपवादों में न जोड़ें, और mok3com@mtguardpc.com पर संपर्क करें।
 
@@ -225,7 +225,7 @@ Un programa de cuidado familiar para PC con **Windows**. Te ayuda a organizar el
 - **La interfaz del programa está en árabe e inglés.** Esta página está en varios idiomas solo para presentarlo.
 
 ### Descarga
-**[⬇ Descargar Mok3com.TimeGuard.Setup.exe](https://github.com/mok3com/timeguard/releases/latest/download/Mok3com.TimeGuard.Setup.exe)**
+**Pronto**
 
 Si Windows muestra **Windows protected your PC**, es porque el instalador aún no tiene firma de código: comprueba el origen del archivo y compara el SHA-256 publicado en la [página de descarga](https://mtguardpc.com/download.html), luego haz clic en **More info** y en **Run anyway**. Si tu antivirus informa del archivo, detente, no lo añadas a las exclusiones y escribe a mok3com@mtguardpc.com.
 
