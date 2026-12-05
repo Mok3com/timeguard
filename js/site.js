@@ -59,11 +59,11 @@
       metaDesc: 'برنامج رقابة أبوية لويندوز: تنظيم وقت الكمبيوتر، حظر البرامج والمواقع، استراحات الصلاة والراحة، بث حي وتحكم عن بُعد من المتصفح أو تليجرام، وإدارة البرامج العاملة لحظياً.',
       dlBarTag: '🪟 نسخة ويندوز',
       dlBarText: 'جرّب كل مزايا Mok3com TimeGuard لمدة 30 يوم',
-      dlBarBtn: 'تحميل البرنامج',
+      dlBarBtn: 'قريباً',
       dlBarClose: 'إغلاق شريط التحميل',
       dlbTitle: 'جاهز تجرّب البرنامج على جهازك؟',
       dlbSub: 'نسخة ويندوز بتثبيت خطوة واحدة، وتجربة كاملة لكل المزايا لمدة 30 يوم.',
-      dlbCta: 'تحميل البرنامج الآن',
+      dlbCta: 'قريباً',
       dlbNote: 'لو ظهرت رسالة «Windows protected your PC»: المثبّت لم يُوقَّع بشهادة بعد، فتحقّق من بصمة SHA-256 في صفحة التحميل ثم اضغط «More info» و«Run anyway».',
       dlbMore: 'متطلبات النظام وشرح التثبيت خطوة بخطوة',
       contactTitle: 'للطلب والتفاصيل والتفعيل',
@@ -116,11 +116,11 @@
       metaDesc: 'Parental-control software for Windows PCs: daily screen-time limits, app and website blocking, prayer and health breaks, live screen viewing and remote control from any browser or Telegram.',
       dlBarTag: '🪟 Windows build',
       dlBarText: 'Try every Mok3com TimeGuard feature for 30 days',
-      dlBarBtn: 'Download',
+      dlBarBtn: 'Soon',
       dlBarClose: 'Dismiss download bar',
       dlbTitle: 'Ready to run it on your own PC?',
       dlbSub: 'Windows build — a one-step install, and a full 30-day trial of every feature.',
-      dlbCta: 'Download the program',
+      dlbCta: 'Soon',
       dlbNote: 'If Windows shows "Windows protected your PC": the installer is not code-signed yet. Check the SHA-256 checksum on the download page, then click "More info" and "Run anyway".',
       dlbMore: 'System requirements and step-by-step install',
       contactTitle: 'Orders, details & activation',
@@ -440,7 +440,6 @@
     el('dlb-title').textContent = u.dlbTitle;
     el('dlb-sub').textContent = u.dlbSub;
     el('dlb-cta-t').textContent = u.dlbCta;
-    el('dlb-note').textContent = u.dlbNote;
     if (el('dlb-more')) el('dlb-more').textContent = u.dlbMore;
 
     el('contact-title').textContent = u.contactTitle;
