@@ -620,9 +620,9 @@
       function tick() {
         cx += (tx - cx) * 0.075;
         cy += (ty - cy) * 0.075;
-        orbP.style.transform = 'translate3d(' + (cx * 26).toFixed(2) + 'px,' + (cy * 20).toFixed(2) + 'px,0)';
+        orbP.style.transform = 'translate3d(' + (cx * 34).toFixed(2) + 'px,' + (cy * 26).toFixed(2) + 'px,0)';
         markWrap.style.transform =
-          'perspective(700px) rotateX(' + (-cy * 7).toFixed(2) + 'deg) rotateY(' + (cx * 9).toFixed(2) + 'deg)';
+          'perspective(680px) rotateX(' + (-cy * 9).toFixed(2) + 'deg) rotateY(' + (cx * 12).toFixed(2) + 'deg)';
         if (Math.abs(tx - cx) > 0.001 || Math.abs(ty - cy) > 0.001) {
           raf = requestAnimationFrame(tick);
         } else {
