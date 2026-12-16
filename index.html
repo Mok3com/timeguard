@@ -479,6 +479,16 @@
       * { transition: none !important; }
     }
 
+    /* short laptop viewports: keep the whole card on screen */
+    @media (max-height: 900px) and (min-width: 561px) {
+      .stage { padding: clamp(12px, 3vh, 32px) 0 clamp(10px, 2.6vh, 26px); }
+      .card { padding-top: clamp(22px, 4vh, 42px); padding-bottom: clamp(20px, 3.4vh, 34px); }
+      .mark-wrap { width: clamp(96px, 13vh, 128px); height: clamp(96px, 13vh, 128px); }
+      h1 { font-size: clamp(1.8rem, 1rem + 2.6vw, 3rem); }
+      .rule { margin: clamp(14px, 2.2vh, 22px) auto clamp(12px, 2vh, 20px); }
+      .contact { margin-top: clamp(16px, 2.4vh, 28px); padding-top: clamp(12px, 2vh, 22px); }
+    }
+
     @media (max-width: 560px) {
       .card { border-radius: 20px; }
       .mark-sm span { font-size: .92rem; }
