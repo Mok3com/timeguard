@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl" id="web-root">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Mok3com Time Guard — الموقع قيد الإنشاء</title>
   <meta name="theme-color" content="#F7FAFF" />
   <meta name="description" content="موقع Mok3com Time Guard قيد الإنشاء وسيعود قريباً. للتواصل: mok3com@mtguardpc.com" />
@@ -56,6 +56,7 @@
       display: flex;
       flex-direction: column;
       min-height: 100%;
+      min-height: 100dvh; /* the small viewport height while phone toolbars are showing */
       overflow-x: hidden;
       position: relative;
     }
@@ -100,6 +101,11 @@
       max-width: 1080px;
       margin: 0 auto;
       padding: clamp(18px, 3.2vw, 30px) clamp(18px, 4vw, 30px);
+      /* phone safe areas: nothing under the notch, the camera cut-out or the home indicator */
+      padding-top: max(clamp(18px, 3.2vw, 30px), env(safe-area-inset-top));
+      padding-bottom: max(clamp(18px, 3.2vw, 30px), env(safe-area-inset-bottom));
+      padding-inline-start: max(clamp(18px, 4vw, 30px), env(safe-area-inset-left));
+      padding-inline-end: max(clamp(18px, 4vw, 30px), env(safe-area-inset-right));
       display: flex;
       flex-direction: column;
       flex: 1 1 auto;
@@ -148,7 +154,7 @@
       padding: 9px 16px;
       border-radius: var(--r-pill);
       cursor: pointer;
-      transition: border-color .18s ease, color .18s ease, background .18s ease;
+      transition: border-color .18s ease, color .18s ease, background .18s ease, transform .12s ease;
       backdrop-filter: blur(6px);
     }
     .lang-btn:hover {
@@ -160,6 +166,8 @@
       outline: 3px solid rgba(29, 90, 224, .3);
       outline-offset: 2px;
     }
+    /* press feedback: the one control on the page answers the finger at once */
+    .lang-btn:active { transform: scale(.97); }
 
     /* ---------- centre card ---------- */
     .stage {
@@ -305,6 +313,8 @@
     /* language blocks */
     [data-lang-block] { display: none; }
     [data-lang-block].is-on { display: block; }
+    /* Arabic is the default copy: it still shows if the script never runs */
+    html[lang="ar"] [data-lang-block="ar"] { display: block; }
 
     @media (prefers-reduced-motion: reduce) {
       .pill i { animation: none; }
