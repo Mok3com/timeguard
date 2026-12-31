@@ -2575,9 +2575,11 @@ body::after {
    No :has(), no color-mix(), no oklch/lab, no conic-gradient.
    ------------------------------------------------------------ */
 
-/* the top bar lost its GitHub pill, so keep the message readable on phones */
+/* the top bar lost its GitHub pill; on phones a clipped sentence reads worse
+   than no sentence, so the bar shows only the «قريباً»/Soon pill and the close button.
+   The 30-day trial is already stated in the stats row under the hero. */
 @media (max-width: 560px) {
-  .dlbar-text { display: block; font-size: 0.72rem; }
+  .dlbar-text { display: none; }
 }
 
 /* ---------- reduced motion ---------- */
