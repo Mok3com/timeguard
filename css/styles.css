@@ -1400,8 +1400,7 @@ html.aos-on [data-aos].aos-animate {
 
 /* ---------- 16b. Small phones ---------- */
 @media (max-width: 640px) {
-  .dlbar-tag,
-  .dlbar-gh { display: none; }
+  .dlbar-tag { display: none; }
   .dlbar-inner { gap: 8px; }
   .dlbar-text { font-size: 0.8rem; }
   .dlbar-btn { padding: 6px 12px; font-size: 0.78rem; }
@@ -1766,7 +1765,9 @@ body.dlbar-off .dlbar { display: none; }
 
 .legal-hero {
   padding-block: clamp(28px, 4vw, 54px) clamp(12px, 1.6vw, 20px);
-  background: linear-gradient(180deg, #EFF5FF 0%, var(--bg) 100%);
+  background:
+    radial-gradient(620px 260px at 84% 0%, rgba(200, 128, 42, 0.16), rgba(200, 128, 42, 0) 66%),
+    linear-gradient(180deg, rgba(200, 128, 42, 0.06) 0%, rgba(200, 128, 42, 0) 100%);
   border-block-end: 1px solid var(--line-2);
 }
 
@@ -1801,8 +1802,8 @@ body.dlbar-off .dlbar { display: none; }
   margin: 22px 0;
   padding: 16px 18px;
   border-radius: var(--r-md);
-  border: 1px solid #CFE3FF;
-  background: #F2F8FF;
+  border: 1px solid rgba(198, 166, 122, 0.55);
+  background: linear-gradient(180deg, #FFFFFF 0%, #FDF5EA 100%);
   color: var(--ink-2);
   font-size: 0.93rem;
   line-height: 1.85;
@@ -1962,39 +1963,6 @@ html[lang="ar"] {
 .hero-btns .btn { padding-inline: 22px; }
 
 
-/* ---------- GitHub link: top bar + footer ---------- */
-.dlbar-gh {
-  flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 13px;
-  border-radius: var(--r-pill);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  background: rgba(255, 255, 255, 0.12);
-  color: #fff;
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-decoration: none;
-  direction: ltr;
-  transition: background 0.2s ease, transform 0.24s var(--ease);
-}
-.dlbar-gh:hover { background: rgba(255, 255, 255, 0.24); transform: translateY(-1px); }
-.gh-ico { flex: 0 0 auto; display: block; }
-
-.foot-links a.foot-gh {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  direction: ltr;
-}
-
-@media (max-width: 520px) {
-  .dlbar-gh { padding: 6px 9px; font-size: 0.74rem; gap: 5px; }
-  .dlbar-gh .gh-ico { width: 15px; height: 15px; }
-  .dlbar-inner { gap: 6px; }
-}
-
 /* ---------- download page ---------- */
 .hero-os {
   margin: 14px 0 0;
@@ -2089,7 +2057,6 @@ html[lang="ar"] {
 
 /* Small phones and narrow windows */
 @media (max-width: 640px) {
-  .dlbar-gh { display: none; }
   .dlbar-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .dlbar-inner { gap: 8px; }
 }
@@ -2109,4 +2076,511 @@ html[lang="ar"] {
   .dlp-table th, .dlp-table td { padding: 10px; font-size: 0.9rem; }
   .dlp-hash code { font-size: 0.68rem; }
   .dlp-guides .btn { width: 100%; justify-content: center; }
+}
+
+/* ============================================================
+   THEME v2 — depth & warmth (Dec 31, 2026)
+   Warm ivory / sand ground, deep navy ink, amber accent kept
+   beside the brand blue and the mint "ok" green. Adds layered
+   shadows, gradient surfaces, soft glows and a dark footer.
+   Every effect here degrades to a flat colour where the
+   browser does not support it; see the notes at the end.
+   ============================================================ */
+
+/* ---------- tokens ---------- */
+:root {
+  /* warm neutral ground */
+  --bg:            #FBF6EF;
+  --bg-alt:        #F6EDE1;
+  --surface:       #FFFDF9;
+  --surface-soft:  #FDF6EC;
+
+  --ink:           #16213A;
+  --ink-2:         #2A3550;
+  --body:          #4B5468;
+  --muted:         #6B6C7A;
+
+  --line:          #EADFCE;
+  --line-2:        #F3EADD;
+
+  --brand:         #1D53D6;
+  --brand-deep:    #143C9E;
+  --brand-soft:    #E9EEFB;
+  --brand-ring:    rgba(29, 83, 214, 0.26);
+
+  --mint:          #0B8F6D;
+  --mint-soft:     #E3F6EF;
+
+  /* warm accents */
+  --amber:         #C8802A;
+  --amber-deep:    #9E5F17;
+  --amber-soft:    #FAEEDA;
+  --clay:          #B4552F;
+  --clay-soft:     #FBEDE6;
+
+  /* warm-tinted elevation */
+  --sh-xs: 0 1px 2px rgba(74, 48, 20, 0.06);
+  --sh-sm: 0 8px 20px -14px rgba(74, 48, 20, 0.34);
+  --sh-md: 0 24px 46px -32px rgba(74, 48, 20, 0.44);
+  --sh-lg: 0 50px 92px -52px rgba(58, 36, 12, 0.55);
+  --sh-warm: 0 18px 40px -30px rgba(158, 95, 23, 0.55);
+  --edge-top: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --edge-line: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+
+/* ---------- ground: warm wash + two soft glows + fine grain ---------- */
+html {
+  background-color: var(--bg);
+  scrollbar-color: #D9B486 #F3E9DA;
+}
+
+body {
+  background: transparent;
+  background-image: none;
+}
+
+/* fixed glow layer — sits behind everything, never scrolls */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(980px 560px at 92% -12%, rgba(200, 128, 42, 0.15), rgba(200, 128, 42, 0) 64%),
+    radial-gradient(760px 520px at 2% 2%, rgba(29, 83, 214, 0.11), rgba(29, 83, 214, 0) 60%),
+    radial-gradient(820px 560px at 50% 106%, rgba(180, 85, 47, 0.12), rgba(180, 85, 47, 0) 64%),
+    linear-gradient(180deg, #FBF3E7 0%, #F4E7D4 50%, #EEDDC4 100%);
+}
+
+/* paper grain: an SVG noise tile at 3% — adds tooth to the flat areas */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* ---------- header ---------- */
+.navbar {
+  background: rgba(253, 249, 242, 0.62);
+  border-bottom: 1px solid rgba(234, 223, 206, 0.75);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.navbar.is-scrolled {
+  background: rgba(255, 252, 246, 0.94);
+  border-bottom-color: rgba(224, 209, 188, 0.9);
+  box-shadow: 0 22px 44px -38px rgba(58, 36, 12, 0.75), 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.nav-links a::after {
+  background: linear-gradient(90deg, var(--amber), var(--amber-deep));
+  box-shadow: 0 3px 10px -4px rgba(200, 128, 42, 0.9);
+}
+
+.nav-links a:hover,
+.nav-links a.is-active { color: var(--amber-deep); }
+
+.nav-progress i {
+  background: linear-gradient(90deg, var(--amber), var(--brand));
+}
+
+.brand-text strong { color: var(--ink); }
+
+/* ---------- fixed top download bar: deep navy with an amber pill ---------- */
+.dlbar {
+  background: linear-gradient(96deg, #0E1728 0%, #16327A 54%, #244A9C 100%);
+  box-shadow: 0 16px 32px -26px rgba(16, 10, 4, 0.9), inset 0 -1px 0 rgba(200, 128, 42, 0.55);
+}
+
+.dlbar-tag {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(246, 201, 138, 0.45);
+  color: #FBE6C6;
+}
+
+.dlbar-btn {
+  background: linear-gradient(180deg, #F8CE8C 0%, #DFA24C 100%);
+  color: #2B1B08;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 8px 18px -12px rgba(0, 0, 0, 0.9);
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  transition: transform 0.22s var(--ease), box-shadow 0.28s ease,
+              background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #3C7BF6 0%, #1D53D6 52%, #14379B 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.30),
+              0 16px 30px -16px rgba(29, 83, 214, 0.66),
+              0 8px 16px -12px rgba(58, 36, 12, 0.45);
+}
+
+.btn-primary:hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38),
+              0 24px 42px -18px rgba(29, 83, 214, 0.72),
+              0 12px 24px -14px rgba(58, 36, 12, 0.5);
+}
+
+.btn-ok,
+.btn-dl {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26),
+              0 16px 30px -16px rgba(11, 143, 109, 0.6),
+              0 8px 16px -12px rgba(58, 36, 12, 0.4);
+}
+
+.btn-outline {
+  background: #FFFFFF;
+  border-color: rgba(198, 166, 122, 0.55);
+  color: var(--ink);
+  box-shadow: var(--edge-top), 0 2px 4px rgba(74, 48, 20, 0.08);
+}
+
+.btn-outline:hover {
+  border-color: rgba(200, 128, 42, 0.6);
+  color: var(--amber-deep);
+  box-shadow: var(--edge-top), 0 12px 24px -18px rgba(158, 95, 23, 0.6);
+}
+
+/* ---------- hero ---------- */
+.hero-glow {
+  background: radial-gradient(circle, rgba(200, 128, 42, 0.22) 0%, rgba(200, 128, 42, 0) 62%);
+}
+
+.hero-glow--mint {
+  background: radial-gradient(circle, rgba(29, 83, 214, 0.14) 0%, rgba(29, 83, 214, 0) 62%);
+}
+
+/* a third, slow-drifting warm light for depth */
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 46vw;
+  height: 46vw;
+  max-width: 620px;
+  max-height: 620px;
+  inset-inline-start: 26%;
+  top: -18vw;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(180, 85, 47, 0.13) 0%, rgba(180, 85, 47, 0) 66%);
+  animation: hero-drift 18s ease-in-out infinite;
+}
+
+@keyframes hero-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50%      { transform: translate3d(-3%, 4%, 0) scale(1.08); }
+}
+
+.badge {
+  background: linear-gradient(180deg, #FFFDF9 0%, #FBF0DF 100%);
+  border-color: rgba(200, 128, 42, 0.34);
+  color: var(--amber-deep);
+  box-shadow: var(--edge-top), 0 10px 22px -18px rgba(158, 95, 23, 0.7);
+}
+
+/* headline gets a barely-there ink gradient for weight, not colour */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .hero h1 {
+    background-image: linear-gradient(176deg, #101A30 6%, #1D2A48 52%, #3A3550 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #16213A;
+  }
+}
+
+@media (forced-colors: active) {
+  .hero h1 {
+    background-image: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
+.hero-stats b { color: var(--amber-deep); }
+.hero-stats > div:nth-child(2) b { color: var(--brand); }
+.hero-stats > div:nth-child(3) b { color: var(--clay); }
+.hero-stats > div { border-inline-start-color: rgba(200, 128, 42, 0.28); }
+
+/* product shot: warm rim light, deeper stack, soft floor shadow */
+.hero-visual { position: relative; }
+
+.hero-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-inline: -8%;
+  top: -6%;
+  bottom: 2%;
+  border-radius: 40px;
+  pointer-events: none;
+  background: radial-gradient(60% 60% at 50% 40%, rgba(200, 128, 42, 0.20), rgba(200, 128, 42, 0) 72%);
+  filter: blur(6px);
+}
+
+.hero-visual::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-inline: 6%;
+  bottom: -18px;
+  height: 46px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(closest-side, rgba(74, 48, 20, 0.38), rgba(74, 48, 20, 0) 100%);
+  filter: blur(4px);
+}
+
+.shot {
+  background: linear-gradient(158deg, #1E2739 0%, #0B1220 58%, #151C2C 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 60px 96px -58px rgba(46, 28, 8, 0.8),
+              0 30px 54px -42px rgba(29, 83, 214, 0.4),
+              inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.shot::before {
+  background: linear-gradient(140deg, rgba(226, 166, 92, 0.85), rgba(29, 83, 214, 0.6) 52%, rgba(180, 85, 47, 0.6));
+}
+
+/* ---------- sections ---------- */
+.section.alt {
+  background:
+    radial-gradient(760px 340px at 86% 0%, rgba(200, 128, 42, 0.12), rgba(200, 128, 42, 0) 64%),
+    radial-gradient(620px 320px at 6% 100%, rgba(29, 83, 214, 0.07), rgba(29, 83, 214, 0) 62%),
+    linear-gradient(180deg, #EFDFC7 0%, #F6EBDA 100%);
+  border-block: 1px solid rgba(214, 191, 158, 0.9);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), inset 0 -1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.sec-head::before {
+  background: linear-gradient(90deg, var(--amber), #E0A85F 42%, var(--brand));
+  box-shadow: 0 8px 18px -10px rgba(200, 128, 42, 0.85);
+}
+
+.sec-head p { color: var(--muted); }
+
+/* ---------- cards ---------- */
+.fcard {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF4 100%);
+  border: 1px solid rgba(198, 166, 122, 0.55);
+  box-shadow: var(--edge-top), 0 1px 2px rgba(74, 48, 20, 0.10), 0 10px 20px -16px rgba(90, 55, 15, 0.45), 0 30px 50px -36px rgba(90, 55, 15, 0.6);
+}
+
+.fcard::after {
+  background: linear-gradient(90deg, var(--amber), var(--brand));
+  box-shadow: 0 4px 14px -6px rgba(200, 128, 42, 0.8);
+}
+
+.fcard:hover {
+  border-color: rgba(200, 128, 42, 0.55);
+  box-shadow: var(--edge-top), 0 4px 8px rgba(74, 48, 20, 0.08), 0 48px 68px -44px rgba(120, 74, 20, 0.7);
+}
+
+.fcard .ic {
+  background: linear-gradient(160deg, #F1F5FF 0%, #E3EAFA 100%);
+  box-shadow: inset 0 0 0 1px rgba(29, 83, 214, 0.10), inset 0 1px 0 #fff, 0 8px 16px -12px rgba(29, 83, 214, 0.55);
+}
+
+.fcard:nth-child(3n + 2) .ic {
+  background: linear-gradient(160deg, #FDF3E2 0%, #F8E3C4 100%);
+  box-shadow: inset 0 0 0 1px rgba(200, 128, 42, 0.14), inset 0 1px 0 #fff, 0 8px 16px -12px rgba(200, 128, 42, 0.6);
+}
+
+.fcard:nth-child(3n + 3) .ic {
+  background: linear-gradient(160deg, #FBEFE8 0%, #F6DCCE 100%);
+  box-shadow: inset 0 0 0 1px rgba(180, 85, 47, 0.14), inset 0 1px 0 #fff, 0 8px 16px -12px rgba(180, 85, 47, 0.55);
+}
+
+/* pointer spotlight follows the warm accent */
+@media (hover: hover) and (pointer: fine) {
+  .fcard::before {
+    background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 0%), rgba(200, 128, 42, 0.15), rgba(200, 128, 42, 0) 70%);
+  }
+}
+
+/* plans */
+.pcard {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF4 100%);
+  border-color: rgba(198, 166, 122, 0.55);
+  box-shadow: var(--edge-top), 0 1px 2px rgba(74, 48, 20, 0.10), 0 10px 20px -16px rgba(90, 55, 15, 0.45), 0 30px 50px -36px rgba(90, 55, 15, 0.6);
+}
+
+.pcard:hover {
+  box-shadow: var(--edge-top), 0 48px 68px -44px rgba(120, 74, 20, 0.68);
+}
+
+.pcard.pro {
+  background: linear-gradient(168deg, #EAF9F2 0%, #FFFFFF 58%);
+  border-color: #BEE7D9;
+  box-shadow: var(--edge-top), 0 30px 60px -44px rgba(11, 143, 109, 0.55);
+}
+
+.pcard li { border-bottom-color: rgba(234, 223, 206, 0.9); }
+
+/* contact + faq */
+.contact-card {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF4 100%);
+  border-color: rgba(198, 166, 122, 0.55);
+  box-shadow: var(--edge-top), 0 1px 2px rgba(74, 48, 20, 0.10), 0 10px 20px -16px rgba(90, 55, 15, 0.45), 0 30px 50px -36px rgba(90, 55, 15, 0.6);
+}
+
+.contact-card:hover {
+  border-color: rgba(200, 128, 42, 0.55);
+  box-shadow: var(--edge-top), 0 48px 68px -44px rgba(120, 74, 20, 0.68);
+}
+
+.contact-ico {
+  background: linear-gradient(160deg, #FDF3E2 0%, #F8E3C4 100%);
+  box-shadow: inset 0 0 0 1px rgba(200, 128, 42, 0.14), inset 0 1px 0 #fff;
+}
+
+.faq-item {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFCF6 100%);
+  border-color: rgba(198, 166, 122, 0.5);
+  box-shadow: var(--edge-top), 0 1px 2px rgba(74, 48, 20, 0.09), 0 12px 22px -18px rgba(90, 55, 15, 0.45);
+}
+
+.faq-item.open {
+  border-color: rgba(200, 128, 42, 0.45);
+  box-shadow: var(--edge-top), 0 30px 52px -40px rgba(120, 74, 20, 0.55);
+}
+
+/* ---------- banners ---------- */
+.promo-banner {
+  background:
+    linear-gradient(118deg, #FDF2E1 0%, #FFFDFA 44%, #F0F5FE 100%);
+  border-color: rgba(226, 208, 183, 0.85);
+  box-shadow: var(--edge-top), 0 26px 48px -36px rgba(120, 74, 20, 0.5);
+}
+
+.promo-banner::before {
+  background: radial-gradient(circle, rgba(200, 128, 42, 0.24), rgba(200, 128, 42, 0) 68%);
+}
+
+.promo-mark {
+  background: linear-gradient(180deg, #FFFDFA 0%, #FBF1E1 100%);
+  border-color: rgba(226, 208, 183, 0.9);
+  box-shadow: var(--edge-top), 0 10px 20px -14px rgba(120, 74, 20, 0.5);
+}
+
+.dlband {
+  background:
+    radial-gradient(120% 160% at 0% 0%, rgba(200, 128, 42, 0.14) 0%, rgba(200, 128, 42, 0) 55%),
+    linear-gradient(112deg, #FDF2E1 0%, #FFFDFA 48%, #EFF7F3 100%);
+  border-color: rgba(226, 208, 183, 0.9);
+  box-shadow: var(--edge-top), 0 26px 50px -36px rgba(120, 74, 20, 0.5);
+}
+
+.dlband-glow {
+  background: radial-gradient(circle, rgba(200, 128, 42, 0.22), rgba(200, 128, 42, 0) 68%);
+}
+
+.guide-banner {
+  background:
+    radial-gradient(120% 160% at 100% 0%, rgba(200, 128, 42, 0.16) 0%, rgba(200, 128, 42, 0) 55%),
+    linear-gradient(120deg, #FDF3E4 0%, #FFFDFA 52%, #EEF6FB 100%);
+  border-color: rgba(226, 208, 183, 0.9);
+  box-shadow: var(--edge-top), 0 28px 54px -38px rgba(120, 74, 20, 0.5);
+}
+
+/* tour tabs + gallery */
+.ftab {
+  background: linear-gradient(180deg, #FFFDFA 0%, #FCF4E8 100%);
+  border-color: rgba(210, 190, 160, 0.65);
+  box-shadow: var(--edge-top), 0 6px 14px -12px rgba(74, 48, 20, 0.5);
+}
+
+.ftab:hover {
+  border-color: rgba(200, 128, 42, 0.55);
+  color: var(--amber-deep);
+}
+
+.ftab.active {
+  background: linear-gradient(135deg, #3C7BF6, var(--brand-deep));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 14px 26px -16px rgba(29, 83, 214, 0.65);
+}
+
+.gcard {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF4 100%);
+  border-color: rgba(198, 166, 122, 0.55);
+  box-shadow: var(--edge-top), 0 1px 2px rgba(74, 48, 20, 0.10), 0 10px 20px -16px rgba(90, 55, 15, 0.45), 0 30px 50px -36px rgba(90, 55, 15, 0.6);
+}
+
+.gcard:hover {
+  border-color: rgba(200, 128, 42, 0.5);
+  box-shadow: var(--edge-top), 0 42px 62px -42px rgba(120, 74, 20, 0.6);
+}
+
+/* ---------- footer: deep warm navy ---------- */
+.footer {
+  position: relative;
+  background: linear-gradient(180deg, #1C2334 0%, #141A27 100%);
+  border-top: 1px solid rgba(200, 128, 42, 0.4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  color: #C7CDDA;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 120px;
+  pointer-events: none;
+  background: radial-gradient(60% 100% at 50% 0%, rgba(200, 128, 42, 0.16), rgba(200, 128, 42, 0) 70%);
+}
+
+.footer .foot-text { color: #A9B1C2; }
+.footer .foot-text #foot-desc { color: #E8EBF3; }
+
+.footer .foot-links a {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #DCE1EC;
+}
+
+.footer .foot-links a:hover {
+  background: rgba(255, 255, 255, 0.11);
+  border-color: rgba(246, 201, 138, 0.6);
+  color: #F7CE95;
+}
+
+/* ---------- lightbox keeps its depth ---------- */
+.lb-card {
+  box-shadow: 0 60px 110px -50px rgba(16, 10, 4, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+/* ---------- compatibility notes ----------
+   backdrop-filter  → prefixed -webkit- on both rules; without it the
+                      header stays at its translucent colour over the
+                      warm page (slightly less blur, still readable).
+   background-clip:text (hero h1) → inside @supports; elsewhere the h1
+                      keeps its solid --ink colour. forced-colors resets it.
+   body::after grain (SVG data URI) → if a browser refuses the URI the
+                      layer is simply empty; nothing else depends on it.
+   scrollbar-color  → Chrome 121+, Firefox; ignored elsewhere.
+   logical properties (inset-inline-*) → already used across the old
+                      stylesheet, so no new floor is introduced.
+   Everything else is gradients, inset/multi-layer box-shadows, filters
+   and transitions: supported in Chrome, Edge, Firefox and Safari 14+.
+   No :has(), no color-mix(), no oklch/lab, no conic-gradient.
+   ------------------------------------------------------------ */
+
+/* the top bar lost its GitHub pill, so keep the message readable on phones */
+@media (max-width: 560px) {
+  .dlbar-text { display: block; font-size: 0.72rem; }
+}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero::after { animation: none; }
 }
